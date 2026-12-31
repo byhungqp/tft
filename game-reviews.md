@@ -204,3 +204,7 @@ Diamond+ 19.2b [Advanced Explorer](https://tactics.tools/explorer-advanced/) che
 | [Kai’Sa](https://tactics.tools/explorer-advanced/AQBUA) | Guinsoo’s Rageblade | −0.54 | 17.1% | 196k |
 | Kai’Sa | Kraken’s Fury | −0.57 | 18.6% | 98k |
 | Kai’Sa | Last Whisper | −0.10 | 15.9% | 70k |
+| [Vayne](https://tactics.tools/explorer-advanced/AQB-A) | Giant Slayer | −0.41 | 15.2% | 41k |
+| Vayne | Striker’s Flail | −0.42 | 16.4% | 11k |
+
+At 3-2 we had 90 HP with Patient Study, took Espresso and went six. I misread Draven’s completed gold sword as a loose B.F. Sword after Krugs. The Bow stayed separate and Samira unlocked, confirming he held two items. Check the tooltip on returning from a missed loot round. We went seven at 3-3 from 11/36 XP and 60g, adding Samira and selling both Neekos to hold 32. Two losses cost 20 HP. On 3-4 we took Gloves, which made Last Whisper with Draven’s Bow. At 3-5 the short roll found Draven 2 and Swain. Fielding Draven 2, Samira, Olaf and Swain showed 5/5 unique star levels for Vayne. Stop on this hit and protect the 4g purchase.
