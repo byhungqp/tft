@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFT 19.2b · 13 games, round by round</title>
+<style>
+:root{--bg:#10141b;--panel:#181f2b;--up:#202937;--line:#323d4d;--text:#eef3fb;--dim:#afbdce;--gold:#f6cc80;--mint:#76e2c5;--coral:#ffabab;--ink:#0e141a;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 'Segoe UI',system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1470px;margin:auto;padding:28px 4vw 50px}header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}header{padding-bottom:24px}
+a{color:var(--mint);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}nav{display:flex;gap:17px;flex-wrap:wrap;font-size:14px}
+.meta{font-size:11px;color:var(--dim);letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,3.1vw,47px);letter-spacing:-.04em;font-weight:700;line-height:1.16;margin:8px 0 13px}h2{font-size:22px;letter-spacing:-.02em}h3{font-size:18px;line-height:1.27}
+.lede{color:var(--dim);max-width:900px}b,strong{font-weight:650}small,.sub{font-size:13px;color:var(--dim)}.mint{color:var(--mint)}.gold{color:var(--gold)}.loss{color:var(--coral)}
+button,input,select{font:inherit;color:var(--text);background:#131a25;border:1px solid var(--line);padding:8px 12px;border-radius:7px;min-height:38px}button,select{cursor:pointer}button:hover,select:hover{background:#293549;border-color:#647994}button:focus-visible,input:focus,select:focus,summary:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+button[aria-pressed=true],.primary{background:var(--mint);color:var(--ink);border-color:var(--mint);font-weight:650}.primary:hover{background:#a0efd9}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{border:1px solid var(--line);border-radius:13px;background:var(--panel);overflow:hidden}.player{border-top:3px solid var(--accent);padding:17px 19px}.name{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.name h2{color:var(--accent)}.player p{margin:6px 0}.player button{background:none;border:0;color:var(--accent);padding:0;min-height:26px;text-align:left;font-weight:600}
+.spark{width:100%;height:55px;display:block;margin:9px 0}.snap{fill:var(--accent)}.check{color:var(--dim);text-align:right;font-size:13px}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.tabs{margin-top:26px;padding:14px 0;gap:9px;border-top:1px solid var(--line)}.tabs button{padding-inline:17px}
+.controls{background:var(--panel);padding:16px 18px;border-radius:12px;border:1px solid var(--line);margin-bottom:19px}.controls .row{gap:12px;align-items:flex-end}.controls label{display:flex;gap:5px;flex-direction:column;font-size:13px;color:var(--dim);font-weight:600}.controls input,.controls select{font-size:15px;color:var(--text);font-weight:400}.controls input[type=number]{width:94px}.controls input[type=search]{width:100%;min-width:165px}.grow{flex:1}.short{padding:5px 10px;font-size:13px;min-height:32px}.controls p{margin-top:12px}
+.heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:17px 0 12px}.compare{align-items:start}.roundTop{padding:17px 18px;background:var(--panel);border-top:3px solid var(--accent)}.roundTop h3{margin-top:12px}.stats{display:flex;gap:7px 16px;flex-wrap:wrap;margin:12px 0 7px}.stats span{display:flex;flex-direction:column;font-weight:650}.stats small,.pill{font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase}
+.pill{background:var(--up);padding:4px 9px;border-radius:5px}.roundTop .name b{color:var(--accent);font-size:17px}.lesson{padding:0 18px 15px}.lesson p{margin:4px 0 10px}.lesson .meta{font-size:10px}.frame{border-top:1px solid var(--line);padding:13px 17px}.frame .row{font-size:13px;gap:4px 11px}.frame p{margin:7px 0 2px;font-size:14px}.shot{color:var(--dim);font-size:13px}.shop{margin-top:8px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.shop span{background:var(--up);font-size:12px;text-align:center;border-radius:4px;display:flex;justify-content:center;align-items:center;min-height:32px;line-height:1.17;padding:5px 2px;overflow-wrap:anywhere}.shop .muted{color:var(--dim);background:#131923}
+.time{font-weight:650;font-variant-numeric:tabular-nums}.reference{font-size:12px;color:var(--dim);display:block;margin-top:8px}
+details summary{cursor:pointer}details summary:hover{color:var(--mint)}.readme{padding:16px 18px;margin-top:23px}.readme summary{font-weight:600}.readme p{margin:11px 0 0;max-width:106ch}.readme b{color:var(--text)}
+.full{margin-bottom:13px}.full summary{list-style:none;display:grid;align-items:center;grid-template-columns:54px 85px minmax(170px,1fr) minmax(160px,1fr) 115px 25px;gap:12px;padding:15px 18px}.full summary::-webkit-details-marker{display:none}.full summary:after{content:'+';font-size:21px;color:var(--mint)}.full[open] summary:after{content:'−'}.full[open] summary{border-bottom:1px solid var(--line)}
+.fullbody{display:grid;grid-template-columns:1fr 2fr}.fullbody .lesson{padding-top:18px;border-right:1px solid var(--line)}.fullbody .frame:first-child{border-top:none}.fullbody .shop{max-width:510px}.fullbody .shop span{overflow-wrap:normal}.fullbody .stats{margin-top:0;margin-bottom:16px}.jump{padding:0;background:none;border:0;min-height:24px;text-decoration:underline;text-underline-offset:3px;color:var(--mint);font-size:13px}
+.practice{padding:18px}.practice p{margin:10px 0}.practice h3{color:var(--accent)}.practice textarea{display:block;width:100%;resize:vertical;padding:10px;font:inherit;background:#111923;color:var(--text);border:1px solid var(--line);border-radius:6px;margin:14px 0}.chosen{background:#1b302f;border-left:3px solid var(--mint);padding:9px 12px;margin:10px 0 0;font-size:13px}.note{padding:15px 18px;background:#1d2530;border-left:3px solid var(--gold);margin-bottom:15px}.note p{margin:5px 0}.empty{padding:28px;color:var(--dim);text-align:center}.next{justify-content:center;margin:22px 0}footer{padding-top:20px;margin-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--dim)}
+[hidden]{display:none!important}
+@media(max-width:1030px){.grid{grid-template-columns:1fr}.player .spark{display:none}.player{padding:10px 15px}.player p{margin:3px 0}.compare .shop{max-width:530px}.fullbody{grid-template-columns:1fr}.fullbody .lesson{border-right:none;border-bottom:1px solid var(--line)}.full summary{grid-template-columns:44px 72px 1fr 30px}.full summary span:nth-child(n+4){display:none}.fullbody .shop span{overflow-wrap:anywhere}}
+@media(max-width:580px){main{padding:18px 12px}.controls{padding:12px}.tabs button{padding:7px 10px}.full summary{padding:12px;gap:6px;grid-template-columns:38px 52px 1fr 18px;font-size:13px}.row{gap:6px}.controls .row{gap:9px}button,select,input{padding:6px 9px}.frame{padding:12px}.shop span{font-size:11px}.grow{min-width:180px}nav{gap:10px}.player .sub{font-size:12px}}
+@media print{body,main,.card,.roundTop,.controls,.frame,.shop span,.note,.pill,.chosen{color:#111!important;background:white!important}*{color:#111!important}main{padding:0}header nav,.tabs,.controls,.player,.next,footer,button,.readme{display:none!important}.grid,.fullbody{display:block}.frame,.lesson,.roundTop{break-inside:avoid}.card{margin-bottom:12px;overflow:visible}.full summary{display:block}}
+</style>
+</head>
+<body><main>
+<header><div class="meta mint">Teamfight Tactics &nbsp; / &nbsp; Set 19 &nbsp; / &nbsp; Patch 19.2b</div>
+<nav><a href="./tft-19.2b-tree.html" id="tree">Decision tree</a><a href="./tft-19.2b-lines.html">Line guide</a><a href="./tft-19.2b-decisions.csv" download>Decisions CSV</a><a href="./tft-19.2b-rounds.csv" download>Replay CSV</a><a href="./tft-19.2b-rounds.json" download>JSON</a></nav></header>
+<h1>13 games, round by round</h1>
+<p class="lede">Choose a game for each player or search all 13 by round, HP, level and gold. Each timestamp links to the public recording. The third games from title and YBY1 show the same match.</p>
+<div class="heading"><span class="meta" id="counts"></span><a href="#method" id="help" class="sub">Coverage and reading notes ↓</a></div>
+<div class="row" style="margin:0 0 14px;gap:16px" id="pickers">
+<label>Greed <select id="pick0"></select></label>
+<label>title <select id="pick1"></select></label>
+<label>YBY1 <select id="pick2"></select></label>
+<button id="shared" class="short">Pair both views of APAC G3</button>
+</div>
+<section id="players" class="grid"></section>
+<div class="row tabs" id="tabs"><button data-tab="compare">Compare rounds</button><button data-tab="game">Full game log</button><button data-tab="practice">Practice a decision</button></div>
+<section class="controls">
+<div id="roundTools">
+<div class="row"><label>Compare<select id="scope"><option value="">Selected games</option><option value="all">All 13 games</option></select></label><label>Round<select id="round"></select></label><button data-dir="-1" aria-label="Previous round">←</button><button data-dir="1" aria-label="Next round">→</button>
+<label>Your HP<input type="number" min="1" max="100" id="hp" placeholder="1–100"></label><label>Your level<input type="number" min="1" max="10" id="level" placeholder="1–10"></label><label>Your gold<input type="number" min="0" max="999" id="gold" placeholder="0+"></label>
+<label>Observed streak<select id="streak"><option value="">Any</option></select></label><button id="clear">Clear inputs</button></div>
+<p class="sub" id="hint"></p>
+<div class="row" id="shortcuts" style="margin-top:12px"><button class="short" id="low">4-2 · Compare 39 HP</button><button class="short" data-go="2-3">2-3 · Early losses</button><button class="short" data-go="3-5">3-5 · Level 7</button><button class="short" data-go="4-1">4-1 · Unlock</button><button class="short" data-go="4-2">4-2 · Spend or hold</button><button class="short" data-go="4-5">4-5 · Rebuild</button><button class="short" data-go="5-2">5-2 · Level 9?</button><button class="short" data-go="6-6">6-6 · Yorick</button></div>
+</div>
+<div class="row" id="gameTools" hidden><label>Games<select id="logs"><option value="">Selected games</option><option value="all">All 13 games</option></select></label><label>Player<select id="player"></select></label><label>Stage<select id="stage"><option value="">All stages</option></select></label><label class="grow">Find a unit, item, round or action<input type="search" id="search" placeholder="Vayne, Lich Bane, scout, 4-2…"></label><button id="expand">Expand all</button><button id="collapse">Collapse all</button></div>
+</section>
+<section id="output" aria-live="polite"></section>
+<div class="row next" id="next"><button data-dir="-1">← Previous round</button><button data-dir="1">Next round →</button></div>
+<details id="method" class="card readme"><summary>How to read the evidence and compare positions</summary>
+<div class="sub">
+<p><b>Scope.</b> Five Greed games, five title games and three YBY1 games cover 12 distinct matches. The remade opener is excluded. The last personal round includes any later result screen. The public players were checked at selected moments in every round, with closer checks during several transitions. Buffering, overlays, scouting and gaps between checks obscure actions. The log cannot establish every buy, sell, refresh, exact hex, item transfer, augment or unseen opponent. It does not identify hidden intent. A timestamp is a point to inspect, sometimes several seconds or more from the exact action. Twitch archives can expire.</p>
+<p><b>Patch.</b> Greed’s upload labels 19.2b and specifies an alternate account. The other games are from Day 2 of the APAC K/DA Cup. Their patch comes from the <a href="https://eukleos.app/events/prismatic-tour-tft-pro-circuit-apac-kda-cup" target="_blank" rel="noopener">APAC event record</a>. See the <a href="https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2/" target="_blank" rel="noopener">Riot update</a> and <a href="./tft-19.2b-vods.md">source notes</a>.</p>
+<p><b>Evidence.</b> The timestamped notes combine what is visible with qualified readings of the HUD, translations and occasional captions. Shop slots run left to right. Changes are compared within a single round. The number after a champion’s name in a change note gives the shop slot that became empty. A dot means empty, a question mark means unreadable. Missing fields were not seen clearly. An empty slot, hover or drag alone cannot establish a purchase, equip or sale. Some positions refer to combat movement. Unit names read from small portraits may be uncertain.</p>
+<p><b>Numbers.</b> HP compares the first reading of the round with the first reading of the next. Outcomes use HP, streaks and result screens. A W or L marks the streak at that checkpoint. Gold changes use only the preceding known gold in the same round. They include all sources and purchases. Level and gold sequences omit duplicate readings in a row. Free rolls are shown only when recorded. A zero is an observed zero. Next-round HP after elimination is blank. A zero-HP elimination reading includes losses that went below zero. Fielded counts use the usual level cap unless an extra slot is visible.</p>
+<p><b>Practice.</b> Only the opening reading of each round is used in practice. For a closer numerical comparison, enter optional values in Compare rounds. Each game is compared at a single recorded moment with all the requested fields. Readings after a recorded HP drop or streak change are excluded. Other checks may already be in combat. Streak requires an exact recorded match. The entering streak is reconstructed separately from prior results. Smaller differences rank first. The distance adds one point for a level, one per ten HP and one per ten gold. This is a search aid. Your streak, items, augment, units and scouted opponents can make a numerically similar example inappropriate. No inputs leave this page.</p>
+<p><b>Coaching.</b> The advice and alternatives are interpretations. Fourth or lower misses the top-three goal. Early successes and poor finishes both matter here. The examples cannot establish win rates or prove which decision caused the result.</p>
+</div></details>
+<footer><span>19.2b &nbsp;·&nbsp; Public replay review &nbsp;·&nbsp; 31 December 2026 UTC</span><a href="#top">Back to top ↑</a></footer>
+</main>
+<script>
+const model=/*DATA*/;
+(function start(){
+const $=id=>document.getElementById(id)
+const pool=model.players, users=pool.filter(u=>u.game===1)
+const all=pool.flatMap(u=>u.rounds), ids=[...new Set(all.map(r=>r.id))].sort()
+const tag=u=>u.player+' G'+u.game
+const group=u=>users.findIndex(x=>x.player===u.player)
+const selected=()=>$(mode==='game'?'logs':'scope').value==='all'?pool:users
+const findGame=(i,n)=>pool.find(u=>group(u)===i&&u.game===+n)
+const colors=['#77e2c5','#e6b5ff','#f5cb82']
+const accent=u=>colors[group(u)]
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const uniques=a=>a.filter(x=>x!==null).filter((x,i,b)=>i===0||x!==b[i-1])
+const seq=(r,k)=>uniques(r.points.map(p=>p[k])).join(' → ')||'—'
+const watched=(p,txt)=>`<a class="time" target="_blank" rel="noopener" href="${esc(p.url)}">${txt||p.time+' ↗'}</a>`
+const times=all.flatMap(r=>r.points)
+const labels={hp:'HP',level:'Level',gold:'Gold'}
+const controls=[...Object.keys(labels),'streak']
+$('streak').innerHTML+=[...new Set(times.map(p=>p.streak).filter(Boolean))].sort((a,b)=>a[0].localeCompare(b[0])||Number(a.slice(1))-Number(b.slice(1))).map(s=>`<option>${s}</option>`).join('')
+let mode='compare', revealed=false
+const context={
+'2-1':'YBY1 rerolled Hedge Fund for missing-HP scaling. Greed took access to free shops. title found Lich Bane. Compare the resources each augment changes before copying the opening.',
+'2-3':'Greed and title had fielded four units. YBY1 went to 30 gold with zero deployed. His missing-HP card added a benefit to taking damage. Compare your own augment, interest gain and likely HP cost.',
+'3-2':'All three reached six. title paid 16 from 66 to hold 50, Greed retained five free shops, and YBY1 took a four-Sword augment. Identical levels conceal very different ways to improve the board.',
+'3-5':'All reached seven. Compare Greed at 83 HP and 41 gold, title at 63 and 40, and YBY1 at 65 and 39. Greed and title lost this round. YBY1 won. The seventh slot and the opposing board mattered.',
+'4-1':'Greed reached the Pyke counter at 85 with six of seven deployed. title started buying XP and YBY1 kept a full seven. Check the cost of the missing body against your next opponent.',
+'4-2':'Compare three different spending decisions. Greed had eight saved rolls after leveling. title had 39 HP and only three fielded during the transition. YBY1 hit the 85 counter, then fought at seven. All three won this round.',
+'4-3':'Greed lost 12 HP at eight and YBY1 lost 11 at seven. title stayed at eight and won without a major spend. Judge the next fight from board strength and matchup as well as your level.',
+'4-5':'YBY1 went to one gold at eight and still lost 14 HP. title won with four gold on board. Greed held 21 at the first check. Before rolling, specify the upgrade you would stop on.',
+'5-2':'Greed could pay 48 from 63 at level eight and keep three free rolls. title needed 56 with only 46. YBY1 stayed on a winning eight with 10. Compare the budget after XP and the value of the extra unit.',
+'5-6':'At 56 HP, Greed could absorb several fights. title was at 23 and YBY1 at 20. The same decision to spend or hold has different consequences at these margins.',
+'6-1':'Greed pursued a Yorick upgrade with 56 HP. title had 23 HP and a full nine. YBY1 used his ninth slot at five HP. For an elimination fight, check what improves this fight immediately.',
+'6-2':'title sold down at seven HP while YBY1 repositioned a complete board at five HP. One lost and the other survived. The two lobbies and opponents were different.',
+'6-6':'Greed’s final sequence takes 25 seconds from the first remover hover to combat setup. Rehearse counting copies, moving the items, using the duplicator, and restoring the frontline before lock.'
+}
+function graph(u){
+const coords=u.rounds.map((r,i)=>[3+i*310/(ids.length-1),50-r.hp*.44])
+const path=coords.map(x=>x.join(',')).join(' ')
+return `<svg viewBox="0 0 318 55" class="spark" role="img" aria-label="First HP of every round, starting at 100 and ending at ${u.rounds.at(-1).hp}"><path d="M3 6H313 M3 28H313 M3 50H313" stroke="#435064" stroke-dasharray="3 4" fill="none"/><polyline points="${path}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>${coords.map(([x,y],i)=>`<circle class="snap" r="2" cx="${x}" cy="${y}"><title>${u.rounds[i].id} · ${u.rounds[i].hp} HP</title></circle>`).join('')}</svg>`
+}
+$('counts').textContent=`12 matches  ·  ${all.length} player-rounds  ·  ${times.length} checkpoints  ·  ${times.filter(x=>x.shop).length} shop readings`
+for(const [i,user] of users.entries()){
+ const pick=$('pick'+i)
+ pick.innerHTML=pool.filter(u=>u.player===user.player).map(u=>`<option value="${u.game}">Game ${u.game}</option>`).join('')
+ pick.onchange=()=>{users[i]=findGame(i,pick.value);$('scope').value=$('logs').value='';revealed=false;redraw()}
+}
+$('shared').onclick=()=>{
+ for(const i of [1,2])users[i]=findGame(i,3)
+ mode='compare';$('scope').value=$('logs').value='';choose('4-1')
+}
+function cards(){
+ users.forEach((u,i)=>$('pick'+i).value=String(u.game))
+ $('players').innerHTML=users.map(u=>`<article class="player card" style="--accent:${accent(u)}"><div class="name"><h2>${tag(u)}</h2><span class="pill ${u.topThree?'mint':'loss'}">${u.placement} · ${u.rounds.at(-1).id}</span></div><div class="sub">${u.mode} · ${u.platform}</div><p><b>${u.line}</b></p><div class="sub">${u.summary}</div>${graph(u)}<div class="row" style="justify-content:space-between"><button data-user="${u.player}">Follow ${u.rounds.length} rounds →</button><span class="sub">${watched(u.rounds[0].points[0])} – ${u.last}</span></div></article>`).join('')
+}
+$('round').innerHTML=ids.map(id=>`<option>${id}</option>`).join('')
+$('round').value='4-2'
+$('player').innerHTML=users.map(u=>`<option>${u.player}</option>`).join('')+'<option value="">All players</option>'
+$('stage').innerHTML+=Array.from({length:6},(_,i)=>`<option value="${i+1}">Stage ${i+1}</option>`).join('')
+const chip=(label,value)=>`<span><small>${label}</small>${value}</span>`
+function stats(r){
+ return `<div class="stats">${chip('HP',r.hp+(r.after===null?'':' → '+r.after))}${chip('Level',seq(r,'level'))}${chip('Gold',seq(r,'gold'))+(r.entryStreak?chip('Entering streak',r.entryStreak):'')}</div>`
+}
+const lesson=r=>`<div class="meta mint">When to try it</div><p>${esc(r.copy)}</p><div class="meta gold">When to adjust</div><p>${esc(r.change)}</p>`
+function point(p,selected=false){
+ const line=[p.hp!==null?p.hp+' HP':'',p.level!==null?'Lv '+p.level:'',p.xp?'XP '+p.xp:'',p.gold!==null?`<b class="gold">${p.gold}g</b>`:'',p.fielded!==null?p.fielded+'/'+p.capacity+' fielded':'',p.streak?`<b class="${p.streak[0]==='W'?'mint':'loss'}">${p.streak}</b>`:'',p.free!==null?p.free+' free rolls':''].filter(Boolean)
+ return `<div class="frame"${selected?' style="background:#1b302f"':''}><div class="row">${watched(p)}${line.map(x=>`<span>${x}</span>`).join('')}</div><p>${esc(p.evidence)}</p>${p.shop?`<div class="shop" aria-label="Shop from left to right">${p.shop.map((s,i)=>`<span title="Slot ${i+1} · ${esc(s)}" class="${s==='Empty'||s==='Unreadable'?'muted':''}">${s==='Empty'?'·':s==='Unreadable'?'?':esc(s)}</span>`).join('')}</div>`:''}${p.changes.length?'<span class="reference">'+esc(p.changes.join(' · '))+'</span>':''}${p.goldChange!==null?`<span class="reference">Net ${p.goldChange>0?'+':''}${p.goldChange}g since ${p.goldReference}</span>`:''}</div>`
+}
+function readInputs(){
+ return Object.fromEntries(controls.filter(k=>$(k).value!==''&&$(k).validity.valid).map(k=>[k,k==='streak'?$(k).value:Number($(k).value)]))
+}
+const nearby=/*MATCH*/;
+function result(r){
+ return `<span class="pill ${r.outcome.startsWith('Win')?'mint':r.outcome.startsWith('Loss')?'loss':''}">${r.outcome}${r.hpDelta<0?' · '+r.hpDelta+' HP':''}</span>`
+}
+function position(p){
+ return [p.hp+' HP','Level '+p.level,p.gold===null?'Gold unread':p.gold+' gold',p.xp?'XP '+p.xp:null,p.fielded!==null?p.fielded+' deployed':null,p.free!==null?p.free+' free refreshes':null,p.streak].filter(Boolean).join(' · ')
+}
+const drills={
+'2-1':[
+'You have a Ziggs pair, Zoe, Tear, Bow and Rod. What would make a refresh augment better than the immediate 10 XP offer?',
+'Your PvE bank reached ten and you have Tear, Cloak and Rod. What would justify taking an artifact before you know its holder?',
+'The encounter guarantees prismatic augments. Decide whether to reroll a 22-gold economy offer. What board would you keep if the new option rewards losing HP?'],
+'2-3':[
+'You just lost twice with Guinsoo’s on Gnar and a loose Tear. Which cheap fourth unit makes the next loss smaller?',
+'Last fight ended with 20 gold and Lich Bane on one rear unit. Can you protect that holder while preserving a path to 30?',
+'You took missing-HP scaling, then lost six HP. Is a guaranteed loss worth it to hold 30? What is the cheapest board that could kill one unit without winning?'],
+'3-1':[
+'You had 38 gold and eight reserves before Krugs. How many options would you keep after the fifth slot opens?',
+'At the first check there are two Jaxes on your bench and two in the shop. How much would you spend to end five losses?',
+'You reached Krugs on four losses with 51 gold and a full five. Which pairs would you hold even if they take a large part of your bench?'],
+'3-2':[
+'You have an upgraded frontline opportunity and banked refreshes. Would you use those rolls at six or save them for four-cost units?',
+'You need 16 XP from a bank of 66. Does the sixth slot activate enough to warrant buying the full amount?',
+'You won at five and have spare components. Compare a free-shop augment with additional items that you could use now.'],
+'3-5':[
+'You enter on three wins with an itemized Gnar. Is your best seventh unit a fourth Juggernaut or another source of damage?',
+'Your Jax carries the front while Collab builds. What formation keeps the rear unit safe without losing frontline coverage?',
+'You have a three-item physical carry. Would a fifth tank or a third ranged unit do more against the lobby you scouted?'],
+'4-1':[
+'Pyke is locked. You have 82 gold, an empty bench and seven units. Is any current unit worth giving up to reach 85? What has to be true of the next fight?',
+'You need 54 XP and have 73 gold. How much XP can you buy now in packs of four while keeping at least 50 gold?',
+'You have a three-win streak with a spare Zac and the two itemized units together. Which unit could bait the opposite side?'],
+'4-2':[
+'The Pyke tracker reached 85 last round. You won with only six units. Decide when to buy eight, how to fill two slots and what ends your rolling.',
+'You just lost 12 HP. With 28/60 XP and 75 gold you need 32 gold to level. Which five units or roles must you find before the timer ends?',
+'You just lost 12 HP. At 8/60 XP, leveling costs 52. Decide whether an 85-gold unlock is worth one more fight at seven and what could make you abandon it.'],
+'4-5':[
+'You just lost 12 HP and scouted seven Pentakill. Which side should bait pressure, and which side should have your main tank?',
+'You have won twice since rebuilding. What would justify refreshing when you only have four gold?',
+'The previous round started at 46/60 XP with 53 gold. You just lost 11. Decide on a frontline, backline and minimum acceptable hit before you roll.'],
+'5-2':[
+'At 20/68 XP you need 48 to reach nine. You have three free rolls. What upgrade and ninth unit can you afford after paying for XP?',
+'You need 56 gold for nine with only 46 on hand. Would you level by selling reserves, roll, or let the current board fight?',
+'Your last fight showed over 10,000 damage on one unit. Which side would you put that unit on, and how late would you move it?'],
+'6-1':[
+'You have two spare Yoricks. Compare a three-star chase with the value of retaining strong units and flexible items.',
+'Only iCeEmperoz remains. Your last loss against this opponent cost 16. What can you change with an armory and two extra Yuumis?',
+'At PvE you needed 52 XP with 53 gold. At five HP, what can a ninth unit do for you that rolling at eight cannot?'],
+'6-2':[
+'Two spare Yoricks and a Zac compete for bench space. Identify the enemy you expect and choose a safe side for Vayne.',
+'There is an Ahri in the shop. You have five gold and eight deployed. Count remaining copies before you sell anything else. What is the last unit you would sell?',
+'No reserve units or gold. Which side should take first contact, and which unit needs to keep firing?'],
+'6-6':[
+'You lost 13, 15 and 16 HP in the last three player fights. You have a remover, a duplicator and several Yorick copies. Write the order of your item, unit and positioning actions before the timer expires.']
+}
+function drill(r,u){
+ const i=u.rounds.indexOf(r)
+ const prev=u.rounds[i-1]
+ const explicit=u.game===1&&drills[r.id]?.[group(u)]
+ const opening=r.points[0]
+ const shop=opening.shop?'<p class="sub">Visible shop · '+opening.shop.map(x=>x==='Empty'?'–':x==='Unreadable'?'?':esc(x)).join(' / ')+'</p>':''
+ const before=prev?'<p class="sub">Previous round · '+prev.id+' · '+prev.outcome+' · last observed bank '+(prev.points.filter(p=>p.gold!==null).at(-1)?.gold??'unknown')+'</p>':''
+ const other=r.kind==='Carousel'?'Name the component or completed item you want, its holder, and the best backup if it is taken.':r.kind==='PvE'?'What can you safely hold through PvE? Name your next level or interest goal and who takes the loot.':r.kind==='Opening'?'Which two opening lines would you consider, and which items or units would point you to each?':'Choose a spending limit and a carry side. What shop hit or scouted threat would change that choice?'
+ return before+shop+'<p><b>What would you do now?</b> '+esc(explicit||other)+'</p>'
+}
+function compare(){
+ const id=$('round').value
+ $('tree').href='./tft-19.2b-tree.html#'+id
+ const args=readInputs(),active=Object.keys(args).length>0,training=mode==='practice'
+ const showing=selected()
+ const list=showing.map(u=>({u,r:u.rounds.find(r=>r.id===id)})).filter(x=>x.r)
+ for(const x of list)x.best=nearby(x.r,args,training)
+ list.sort((a,b)=>(a.best?.distance??1e6)-(b.best?.distance??1e6))
+ const bestMatch=list[0]?.best
+ if(!list.length){
+   $('output').innerHTML='<p class="card empty">All selected games ended before '+id+'. <button data-all="1">Show all games at this round</button></p>'
+   $('hint').textContent='Try an earlier round or change the game selection.'
+   for(const btn of document.querySelectorAll('[data-dir]'))btn.disabled=!ids[ids.indexOf(id)+Number(btn.dataset.dir)]
+   return
+ }
+ $('hint').textContent=active?`Closest ${training?'opening readings':'single checkpoints'} appear first. One level, 10 HP and 10 gold have equal weight. Missing inputs are ignored. ${bestMatch?'Check your items, augments and board separately.':'No reading matches all requested fields. Clear one field to widen the comparison.'}`:training?'Pick a round. Use the first reading, write your play, then reveal the sequence. Some first readings are already mid-turn.':'Choose All 13 games to rank every available example. Optional inputs sort games by the closest reading in this round. Use the links below to watch each decision.'
+ const body=list.map(({u,r,best})=>{
+   const matched=!active?'':best?`<div class="chosen"><b>${best.distance===bestMatch.distance?'Closest match':'Nearest for '+tag(u)}</b> · ${best.p.time}<br>${position(best.p)}</div>`:`<div class="sub">No single reading matches these filters.</div>`
+   if(training&&!revealed){
+     const p=r.points[0]
+     return `<article class="practice card" style="--accent:${accent(u)}"><h3>${tag(u)}</h3><p>${position(p)}</p><span class="sub">${u.mode} · ${p.time}</span>${matched}${drill(r,u)}<textarea rows="4" aria-label="${tag(u)} practice answer" placeholder="My move and the condition that changes it…"></textarea></article>`
+   }
+   return `<article class="card" style="--accent:${accent(u)}"><div class="roundTop"><div class="name"><b>${tag(u)}</b>${result(r)}<span class="sub">${u.placement} overall</span></div>${stats(r)}${matched}<h3>${esc(r.title)}</h3></div><div class="lesson">${lesson(r)}<button class="jump" data-user="${u.player}" data-game="${u.game}" data-id="${r.id}">Open ${tag(u)} →</button></div>${r.points.map(p=>point(p,best?.p===p)).join('')}</article>`
+ }).join('')
+ const heading=`<div class="heading"><h2>${id} · ${list[0].r.kind}</h2><span class="sub">${list.length} ${list.length===1?'game':'games'} still in play · ${list.reduce((n,x)=>n+x.r.points.length,0)} checkpoints</span></div>`
+ const warning=list.length<showing.length?`<p class="sub" style="margin-bottom:12px">${showing.filter(u=>!u.rounds.some(r=>r.id===id)).map(u=>`${tag(u)} finished at ${u.rounds.at(-1).id}`).join(' · ')}</p>`:''
+ const insight=showing.every(u=>u.game===1)?context[id]:
+   showing===pool&&id==='4-2'&&args.hp===39?'Greed G2 and title G4 were already eight with seven deployed at the first check. They had 26 and 51 gold. In title G1, 32 of the 75 gold was needed for XP. All three won the round, but only title G1 finished top three. Identify your first tank and damage upgrade before spending.':
+   users[1].game===3&&users[2].game===3&&showing===users&&id==='4-1'?'The two APAC perspectives share a lobby. YBY1 reached eight at 21 HP after ten losses. title had 62 HP and remained at seven. Compare the cost of waiting for 4-2. Greed is an independent ranked example.':''
+ const note=(!training||revealed)&&insight?`<div class="note"><div class="meta gold">Decision to compare</div><p>${insight}</p></div>`:''
+ const reveal=training?`<div class="row next"><button id="show" class="primary">${revealed?'Hide decisions':'Reveal decisions and results'}</button><small>Practice notes last until you change rounds, filters or mode.</small></div>`:''
+ $('output').innerHTML=heading+warning+note+`<section class="grid compare"${list.length===1?' style="grid-template-columns:1fr"':''}>${body}</section>`+reveal
+ if(training)$('show').onclick=()=>{
+   const saved=Array.from($('output').querySelectorAll('textarea')).map(e=>e.value)
+   revealed=!revealed
+   compare()
+   if(revealed)Array.from($('output').querySelectorAll('.roundTop')).forEach((el,i)=>{
+     if(saved[i]?.trim()){
+       const z=document.createElement('div');z.className='chosen';z.textContent='Your play — '+saved[i];el.appendChild(z)
+     }
+   })
+   $('tabs').scrollIntoView({block:'start'})
+ }
+ for(const btn of document.querySelectorAll('[data-dir]'))btn.disabled=!ids[ids.indexOf(id)+Number(btn.dataset.dir)]
+}
+function game(openId){
+ const name=$('player').value,stage=$('stage').value,q=$('search').value.trim().toLocaleLowerCase()
+ const rows=[]
+ for(const u of selected()){
+   if(name&&name!==u.player)continue
+   for(const r of u.rounds){
+     if(stage&&r.stage!==+stage)continue
+     const words=[r.id,tag(u),u.line,u.summary,r.kind,r.title,r.copy,r.change,r.outcome,...r.points.flatMap(p=>[p.evidence,p.time,...(p.shop||[])])].join(' ').toLocaleLowerCase()
+     if(q&&!words.includes(q))continue
+     rows.push(`<details class="card full" id="log-${u.player}-${u.game}-${r.id}"${r.id===openId||(!rows.length&&!openId)?' open':''}><summary><b>${r.id}</b><b style="color:${accent(u)}">${tag(u)}</b><b>${esc(r.title)}</b><span class="sub">${r.hp} HP · Lv ${seq(r,'level')} · ${r.points.length} checks</span>${result(r)}</summary><div class="fullbody"><div class="lesson">${stats(r)}${lesson(r)}<button class="jump" data-go="${r.id}" data-player="${u.player}" data-game="${u.game}">Compare this round →</button></div><div>${r.points.map(p=>point(p)).join('')}</div></div></details>`)
+   }
+ }
+ $('output').innerHTML=`<div class="heading"><h2>${name||'All players'} · ${rows.length} rounds</h2><span class="sub">Open a round to see each timestamp, shop and decision.</span></div>`+(rows.join('')||'<div class="card empty">No matching rounds. Try a different stage or search term.</div>')
+ if(openId)$('log-'+name+'-'+users.find(u=>u.player===name).game+'-'+openId)?.scrollIntoView({block:'start'})
+}
+function redraw(openId){
+ cards()
+ const log=mode==='game'
+ $('roundTools').hidden=log
+ $('gameTools').hidden=!log
+ $('players').hidden=mode==='practice'
+ $('next').hidden=log
+ $('shortcuts').hidden=mode==='practice'
+ for(const b of $('tabs').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.tab===mode))
+ if(log)game(openId);else compare()
+}
+function choose(id){
+ revealed=false
+ $('round').value=id
+ if(mode==='game')mode='compare'
+ redraw()
+ $('tabs').scrollIntoView({block:'start'})
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ const d=b.dataset
+ if(d.tab){mode=d.tab;revealed=false;redraw()}
+ if(d.all){$('scope').value='all';redraw()}
+ if(d.game){
+   const i=users.findIndex(u=>u.player===(d.user||d.player))
+   users[i]=findGame(i,d.game)
+   $('scope').value=$('logs').value=''
+ }
+ if(d.go)choose(d.go)
+ if(d.dir){const next=ids[ids.indexOf($('round').value)+Number(d.dir)];if(next)choose(next)}
+ if(d.user){mode='game';$('logs').value='';$('player').value=d.user;$('stage').value='';$('search').value='';redraw(d.id);if(!d.id)$('tabs').scrollIntoView({block:'start'})}
+})
+for(const k of [...controls,'round','scope','logs','stage','player','search'])$(k).oninput=()=>{revealed=false;redraw()}
+$('clear').onclick=()=>{controls.forEach(k=>$(k).value='');revealed=false;redraw()}
+$('low').onclick=()=>{
+ $('scope').value='all'
+ controls.forEach(k=>$(k).value=k==='hp'?'39':'')
+ choose('4-2')
+}
+$('help').onclick=()=>{$('method').open=true}
+for(const k of ['expand','collapse'])$(k).onclick=()=>{for(const x of $('output').querySelectorAll('details'))x.open=k==='expand'}
+redraw()
+})();
+</script></body></html>

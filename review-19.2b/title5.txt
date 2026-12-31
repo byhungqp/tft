@@ -1,0 +1,58 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+12237 11 100 1||Opening encounter. RRQ YBY1 in lobby again.
+12267 12 100 1 - - 1||Solo unit fighting center. Empty bench.
+12297 13 100 2 0/2 0 2|? _ _ Varus Neeko|K’Sante on left in front and ranged unit behind. Three reserves.
+12327 14 100 3||Scouts level three on green arena with five reserves.
+12357 14 100 3 0/6 0 3|_ _ _ Neeko _|Two matching units among five held. Vest, Sword and Tear in tray.
+12367 21 100 3 - - 3||Two forward and one rear left before choice. Five held.
+12387 21 100 5 0/20 0 5|Neeko Kayn Karthus _ Varus|Jumps two levels. Three Heartsteel. K’Sante with Vest, ranged unit left with green item. Empty bench.
+12417 21 100 5 0/20 0 5||Scouts opponent augment during fight. Loaded rear unit now right. Same shop.
+12457 22 100 5 2/20 1 5 W1|Zoe _ Zoe Kayn _|Three forward, K’Sante right. Two rear left. Single reserve.
+12487 22 100 5 2/20 1 5 W1||Shooter on right at combat, bench empty. Same shop.
+12527 23 100 5 4/20 10 5 W2|Taric Karthus Neeko Annie Karthus|Both rear right. Three Heartsteel. No reserves. Several opponents just reached four.
+12577 23 100 5 4/20 10 5 W2||Fights level four RRQ YBY1. Holds ten and same shop.
+12627 24 100 5 - - 5 W3||Checks home board. Inspects K’Sante with Vest. Three front, two right rear. One reserve.
+12677 25 100 5 6/20 20 5 W3|Gnar Varus Jax Nasus Draven|Fights on purple arena. Shooters now left. Empty bench.
+12717 26 100 5 8/20 21 5 W4||K’Sante pulled toward back left. One unit on front row center, four clustered behind. Bench pair.
+12767 27 100 5 10/20 26 5 W5|Briar _ Lillia Galio _|Five straight. K’Sante back left. Seven reserve pieces. Coins dropping.
+12817 27 100 5 10/20 30 - W5|Briar _ Lillia _ _|Galio slot gone. Five reserves including two matching ranged units right.
+12867 31 100 6 0/36 39 6 W5|Yunara Taric Karthus ? Karthus|Three Heartsteel and two Bodyguard. Two shooters rear right. Four reserves.
+12917 32 100 6 2/36 44 5 W6|Nasus K’Sante Bard Olaf Syndra|One open slot. Full bench. One forward, others back right.
+12927 32 100 6 2/36 45 6 W6|Nasus _ Bard Olaf Syndra|K’Sante slot cleared. Six deployed. Seven reserves. New gold augment icon.
+12977 32 100 6 2/36 50 6 W6|_ _ _ Olaf Syndra|Two more slots empty. Fights on green arena. Bard held.
+13027 33 100 7 0/60 35 7 W7|Renekton _ Annie Ziggs Katarina|Fights level six YBY1 with rear trio right. LILBEATS active. Five reserves.
+13067 34 100 7 - - - W8||Bottom at component carousel. Several cloaks, Tear and Rod visible.
+13087 34 100 7||Waits for earlier picks. Two players near center.
+13117 35 100 7 2/60 52 7 W8|Olaf Annie Garen _ _|One front center. Six toward rear right. Loaded right corner. Five reserves.
+13167 35 88 7 - - - L1||First loss costs 12. Scouts YBY1’s combat.
+13227 36 88 7 4/60 57 7 L1|_ _ _ Senna _|Backline left in combat. Five reserves. Four slots cleared.
+13277 37 80 7 - - - L2||Scouts another board with 191/200 tracker.
+13287 37 80 7 26/60 50 - L2||XP up 22 since previous fight. Drag on bench. Three reserves.
+13327 41 80 8 0/68 8 8 L2|Graves Yunara Ziggs Zoe Graves|Levels, fights team with 191/200. Loaded unit right on highlighted tile. Three benched.
+13357 42 80 8 - - - W1||Gold offers include middle Spoils of War II and right dummy. Middle icon visible later.
+13387 42 80 8 2/68 0 8 W1|? Qiyana Renekton Kayn ?|Five forward with golden tank and three rear right. Ahri corner, two highlighted tiles. Three held.
+13417 42 80 8 2/68 0 8 W1|_ Qiyana Renekton Kayn ?|First slot cleared. New reserve. Fight in center, carries right.
+13457 43 80 8 4/68 1 8 W2|Zoe _ Ekko Ziggs ?|Four held. Itemized frontline central. Back right remains tight.
+13507 43 67 8 4/68 1 - L1||Lost 13 vs XP. Same shop, two reserves left and one right.
+13527 44 67 8||Waits at bottom of component carousel. Tear and Vest still circling.
+13567 45 67 8 6/68 0 8 L1|? ? ? Jhin ?|Five forward in two rows, three rear right. Four held. Two highlighted rear hexes.
+13617 45 57 8 6/68 0 - L2|? ? _ Jhin ?|Third slot now empty. Two held. Lost ten.
+13667 46 57 8 8/68 2 8 L2|Jhin _ _ Yuumi ?|Backline on right. Beam reaches across to left. Three reserves.
+13707 47 57 8 10/68 4 8 W1|_ ? Yorick ? Yorick|Five abreast, geared unit far right in front. Ahri on glowing back right hex, two on bench.
+13717 47 57 8 10/68 4 8 W1||Same shop. Front remains flat for neutrals.
+13767 51 57 8 12/68 1 8 W1|? ? _ ? ?|Geared tank central one row ahead. Three rear right. Ahri moves inward, fox in corner. Bench empty.
+13817 52 57 8||Scouts purple arena. Opponent has six Bodyguard. Two health bars above title’s.
+13867 52 - 8 14/68 8 8||Damage panel open during loss. Two opposing units standing with summons.
+13897 53 44 8 16/68 4 8 L1|Graves Leona ? Leona _|Five front in a line. Tank far right. One reserve. Two Leonas still visible.
+13917 53 44 8 16/68 4 8 L1||Same shop during away fight. Three rear clustered right.
+13967 54 28 8 - - - L2||Scouts green arena during carousel. Three players above 20 HP including title.
+13977 55 28 8 18/68 6 8 L2||Coins in air. Main tank left edge of five. Three rear right. Three reserves.
+13987 55 28 8 18/68 4 8 L2|? Leona ? Renekton Ezreal|Inspects Sterak’s Gage on Yone. One reserve.
+14017 55 28 8 18/68 0 8 L2|? ? Bard ? ?|New shop. Fights level seven on blue arena. Carries firing from right.
+14057 56 28 8 20/68 4 8 W1||Tank now in front of center. Four across second row. One held. YBY1 has a two-star upgrade notification.
+14107 56 10 8 20/68 4 - L1||Loses 18 to green arena. Top three left. YBY1 out.
+14127 57 10 8 22/68 9 8 L1||Solo boss. Same rear right formation. One in reserve.
+14157 61 10 8 24/68 5 8 L1|Leona ? ? ? ?|Six reserves including matching pieces in second and fifth slots. Still level eight.
+14197 61 10 8 24/68 3 8 L1|? ? _ Jhin Renekton|Single reserve left. Fights VP Maris. Backline still right.
+14217 61 0 8||Board cleared. Zero HP as next round loads.
+14277 61 0 8||Results confirm ZETA title third, RRQ YBY1 fourth.

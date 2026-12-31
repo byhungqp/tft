@@ -1,0 +1,63 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+7206 11 100 1||Nasus in planner, checks Kayle.
+7241 12 100 1||Planner includes Ashe, Bard, Galio, Swain, Taliyah and Braum. Checks K’Sante.
+7276 13 100 2 0/2 0 2|Sett _ _ Yunara ?|Matching pair left. Five benched.
+7316 14 100 3 0/6 11 3|_ Lillia _ Lucian Lillia|Two Swiftstriker, two reserves. Belt and Vest in tray. Two shooters left.
+7341 21 100 3 2/6 13 3|Gnar Kennen Gnar Zoe Varus|Reads Ionic Spark Prism Tour. Quest offers three units, item chest and seven gold, then needs signatures and ten fielded.
+7366 21 100 4 0/10 10 4|Gnar Kennen Gnar Zoe Varus|Three Ionic Spark and two Protector. Two items rear left. One unit wide right. Two reserves.
+7391 21 100 4 0/10 11 - W1||Planner now Yunara and Elise. Victory.
+7431 22 100 4 - 13 4 W1|Zoe _ Yunara Taric _|Same spread formation. Four reserves.
+7481 22 100 4 2/10 14 - W2|Zoe _ Yunara Taric _|Second win. Same shop and main corner.
+7526 23 100 5 2/20 12 5 W2|Varus Amumu Renekton Olaf Ezreal|Adds second left shooter. Two Swiftstriker, Battle Mage and Protector with three Ionic Spark.
+7566 24 100 5 - - - W3||Reads Jax panel at component carousel. Actual pick unclear.
+7601 25 100 5 4/20 17 5 W3|Senna Syndra Kennen Viego Senna|Belt icon on center frontline. Four reserves. Carry still left.
+7641 25 100 5 4/20 19 5 W3|Senna Syndra Kennen Viego Senna|Two reserves, same shop. Fighting across center.
+7681 26 100 5 6/20 28 5 W4|Illaoi K’Sante Amumu Elise ?|Now three front left, both carries behind. Two reserves.
+7726 26 100 5 6/20 30 - W5|_ K’Sante Amumu Elise ?|Checks quest again, first slot gone. Top damage 3275.
+7761 27 100 5 - 37 5 W5|_ Gragas Qiyana Yunara _|Both damage dealers now right. Two matching ranged reserves and a K’Sante.
+7806 31 100 6 2/36 50 6 W5|Kennen _ Katarina Viego Renekton|Four front, two rear right. Two Heartsteel and three Ionic. Sunfire icon in tray.
+7851 31 100 6 2/36 50 6 W5||Replaces K’Sante with ranged unit for four Ionic Spark, damage dealers left. Unchanged shop.
+7876 32 100 6||Resistance buff, Booster Pack+ and mana item augment offered.
+7911 32 100 7 0/60 29 7 W6|Senna Kennen _ _ _|Left resistance icon. Reads Sunfire Cape on Annie. Four front, damage left. One reserve.
+7951 33 100 7 2/60 29 7 W7|Shyvana Illaoi Lucian Neeko Nasus|Four Ionic. Two large identical tanks benched. Three items on left carry.
+7996 33 100 7 2/60 29 7 W7|_ Illaoi Lucian Neeko Nasus|Shyvana slot clears. Seven Ionic Spark and two Protector in combat. Three reserves.
+8041 34 100 7 - - 7 W8||Home during carousel. Four forward, three behind left. Sunfire now on central tank.
+8086 35 100 7 4/60 41 7 W8|Ahri Amumu ? Ekko Braum|Seven Ionic. Bow in tray. Three left behind spaced front. Four reserves.
+8131 36 100 7 6/60 54 7 W9|Zoe _ Senna _ Zoe|Moves tank toward middle. Two pairs on right bench. Loose Bow.
+8176 36 100 7 - 55 7 W9||Four reserves remain. Fighting in lower left against 117/150 counter.
+8206 37 93 7 - - - L1||First loss after nine wins. Scouts five True Damage at 204/225.
+8236 41 93 7 26/60 50 7 L1|Malzahar _ _ Lucian K’Sante|Eight reserves including two pairs. Three front left. Four rear staggered.
+8271 41 93 7 30/60 51 7 L1|Malzahar _ _ Lucian _|Fights scouted 204/225 board. K’Sante slot cleared. Three spaced rear units and four forward.
+8306 41 93 7 38/60 52 - W1||Adds eight more XP during fight. Victory.
+8331 42 93 7 - - 7 W1||Hides augment cards to inspect Rod. Four reserves including K’Sante pair.
+8356 42 93 8 0/68 41 8 W1|Karthus _ Leona Varus _|K’Sante front left, two Bodyguard and two Protector. One reserve. Gold augment icon.
+8391 42 93 8 0/68 41 8 W1||Same shop. Two items now on second ranged unit. Fight nearly over.
+8426 43 93 8 2/68 5 8 W2|Ziggs Elise Katarina _ Amumu|Down to five. Six reserves. Star under unit near left. Two loaded rear units.
+8466 43 93 8 2/68 14 8 W2||Three reserves. Same shop. Center group healing, carries at left and center.
+8481 44 93 8 - - - W3||Waits bottom on component carousel.
+8496 44 93 8||Moves upper left near Tear. Pickup hidden.
+8511 45 93 8 4/68 13 8 W3|Graves Briar Elise Zed Karthus|Tear in tray. Seven reserves. Mostly left formation.
+8556 45 93 8 4/68 6 8 W3|? Renekton Ahri _ Jinx|New shop and trait icons. Two sets of matching reserves. Damage dealers left.
+8601 46 93 8 6/68 15 8 W4|? Syndra Amumu Jinx Annie|Jinx in shop again. Holds pair on left bench. Faces 306/400.
+8636 47 93 8 - 12 8 W5|Viego Gragas Malzahar _ Syndra|Coins center. Five grouped in front, three back left. Five bench pieces.
+8661 47 93 8 - 17 8 W5||Same shop. Loose item above left damage dealer.
+8686 51 93 8 - - 8 W5||Belt, Bow, Tear and Sword in anvil. Five around central star. Six reserves.
+8726 51 75 8 10/68 40 - L1|Elise Gnar Gnar Garen Xayah|18 HP lost. Checks augment panel showing Ionic quest, resistance buff and Cybernetic Uplink. Top damage 5898.
+8771 52 75 8 12/68 52 - L1|Swain Renekton Bard Yuumi Senna|Stays eight with 52 at teleport.
+8821 53 59 8 14/68 69 8 L2|Illaoi Syndra ? Galio _|Lost 16 more. Spread rear line with main carry right. Four reserves.
+8836 53 59 8 30/68 53 8 L2||16 XP purchased. Same shop. Rear trio moved left against level nine.
+8881 54 41 8 - - 8 L3||Home view. Front center and rear left. Three losses cost 52 HP.
+8891 54 41 8||Completed item carousel. Approaches right. Exact pick obscured.
+8911 55 41 9 0/68 29 9 L3||Eight-gold drag. Seven Ionic and extra trait icons. Damage concentrated left.
+8936 55 41 9 0/68 37 9 L3|Draven Neeko Amumu Taric _|Four reserves right. Same level, eight gold higher. Fighting in center.
+8956 55 24 9 - 37 - L4||Another 17 lost. Bench still four.
+8996 56 24 9 - 21 9 L4|_ _ _ _ Nasus|Several matching silhouettes in rear. Only Nasus left in shop. Five reserves.
+9041 56 10 9 2/68 21 - L5|_ _ _ _ Nasus|Lost 14. Quest reads nine unique signatures of ten, zero of ten on second condition. Seven Ionic Spark active.
+9046 57 10 9 4/68 37 - L5|Sett Jhin Leona ? Ezreal|Collecting coins. Blue orb left. Six reserves, still seven Ionic.
+9056 57 10 9 4/68 51 9 L5||Nine Ionic Spark. Three reserves. Same shop. Group around left star.
+9066 57 10 9 4/68 51 9 L5||PvE underway. Two items on unit over star. Damage group spread rear.
+9076 57 10 9 4/68 54 - L5||Gold drops. Five reserves. Nine Ionic. Top damage 3214.
+9086 61 10 10 - 6 10 L5|Ahri Mel Qiyana Jinx ?|Level ten and ten Ionic Spark. Three reserves. Four units along rear with fully equipped left corner.
+9106 61 10 10 - 6 10 L5||Front compressed above center. Main carry now rear right. Eleven-gold drag. Two reserves.
+9126 61 10 10 - 7 - W1||White creatures fill board. Top damage 22309. Last fight won.
+9136 61 10 10||First place result screen.

@@ -1,0 +1,49 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+2934 11 100 1||Janna encounter text says two less XP required per level.
+2954 12 100 1||Scouts Yeso’s court. One enemy in right corner.
+2969 13 100 2 0/2 0 2||Emo active. Two on field, five reserves including pair at right.
+2994 14 100 3 0/4 13 2|Gnar Lillia Zoe Kayn Camille|Center Amumu and shooter rear left. One benched. Checks income.
+3029 14 100 3||Scouts ZETA yatsuhashi. Two Hyperpop, tracker 0/5.
+3039 21 100 3 - - 3||Reads level discount. One center, two rear left. Two reserves.
+3049 21 100 3||Scouts COACHTFT. Opposing holder right corner. Deployment limit message.
+3074 21 100 3 2/4 10 3||Item on Amumu. Drags backliner to far left corner. Six reserves with pair right.
+3089 21 100 3 2/4 10 3|_ _ _ _ _|Shop empty. Fights level four ZETA yatsuhashi.
+3114 21 95 3 - - - L1||Down five. Checks another combat at 26/30.
+3129 22 95 4 0/8 15 3 L1|Gragas Kennen Bard Lux Elise|One slot open. Amumu mid and two rear left. Same bench structure.
+3184 22 90 4 - - - L2||Down five. Scouts purple arena showing three Collab.
+3234 23 90 4 2/8 21 4 L2|_ _ _ _ _|Checks Steadfast Heart on Amumu in combat. Two more matching small units left on bench. Enemy at 56/60.
+3279 24 90 4 - - - W1||In center of component carousel after win. Tear remains near middle.
+3329 25 90 5 0/18 22 5 W1|Annie _ _ Gragas _|Leveled. Two Marksman. Amumu center right, rear group left. Four reserves. Faces level five.
+3379 26 87 5 2/18 30 4 L1|_ _ _ _ _|Drags unit over left cluster. Four deployed, five held. Two Edgelord. One-gold sale prompt.
+3394 26 87 5||Scouts COACHTFT. Opposing board has two LILBEATS.
+3439 27 83 5 4/18 39 5 L2|Braum Gragas Zoe Gragas Qiyana|Five held. Amumu center with two items. Others tucked left.
+3484 31 83 5 6/18 50 5 L2|Ezreal Lucian Camille Neeko Taric|Coins falling. Four in reserve including left pair. Loose Tear.
+3534 31 83 5 6/18 51 5 L2|_ _ Camille _ _|Three items on Amumu, two on rear attacker. Three held. Fights level six ZETA with 117/200.
+3554 32 72 5 - - - L3||Gold choices show 21 gold, Double Trouble and Ascension. Later icon matches gold.
+3604 32 72 6 18/34 50 6 L3||Three forward. Two Hitmaker now active. Four reserves. One-gold sale prompt.
+3654 33 72 7 2/58 41 7 W1|Qiyana _ Varus Camille _|Seven deployed with two purple Amumus. Three rear left. Four held.
+3704 33 62 7 2/58 41 - L1||Same shop. Loses ten to Yeso on court.
+3749 34 62 7||Planner open. Lucian, Annie, Braum, Galio and Mel visible. Hovers Yorick.
+3799 35 62 7 4/58 53 7 L1|Katarina _ Kennen Syndra Camille|Three Ionic Spark, two Jazz. Three rear left. Four held right. Fights 332/400.
+3849 36 50 7 18/58 50 7 L2|_ Qiyana Syndra Syndra _|Mixer interface open at 0/30. Four sliders down. Two Syndras offered.
+3864 36 50 7 18/58 50 7 L2||Backline split with geared attacker far right and two on left against Vic1. Shop unchanged.
+3904 37 40 7 32/58 52 7 L3|Yunara Graves Jax Bard Yunara|Four Heartsteel. One geared unit forward, six along rear. Three held.
+3939 41 40 8 0/66 27 5 L3|Ahri Yorick Senna Yone Nasus|Mid-rebuild with three empty slots, eight held. One three-item unit in front. R&B active.
+3979 41 40 8 0/66 3 - L3|Ezreal Kennen _ Malzahar Karthus|New shop. Five held, two Jazz and two LILBEATS. Fights ZETA on 263/350. Left shooter loaded.
+4009 42 40 8 2/66 7 8 W1|Leona Yone Gnar _ Vladimir|Single loaded front center and seven across rear. Four held. Third augment icon now silver.
+4034 42 40 8 - - 8 W1||Rod, Sword, Glove and Bow choice. Three Ionic Spark. Two matching pink units across board and bench.
+4064 42 40 8 2/66 1 8 W1|Draven Neeko _ Garen Shyvana|Geared shooter left corner. Fights seolll. Three held right.
+4104 43 40 8 4/66 3 8 W2|_ Renekton Illaoi Kai’Sa Swain|Two flank protectors now one row ahead of backline. Loaded unit each corner. Two held.
+4149 43 40 8||Scouts five True Damage, tracker 52/60.
+4169 44 40 8 - - - W3||Right of center on carousel. Damage panel leader 9467 vs 2176 second.
+4194 45 40 8 6/66 10 8 W3|Jhin Kayn Sett Swain _|Two-star flash near center right. One reserve. Loaded center tank and rear corners.
+4239 45 40 8 6/66 10 8 W3||Vs WithoutYou, same shop. Left and right shooters still active.
+4279 46 40 8 8/66 10 8 W4|Briar Garen _ _ Xayah|Six units on rear row. One protector above right. Three held.
+4329 47 32 8 10/66 16 8 L1|Olaf Ziggs Camille Briar Syndra|Rear order reversed with three-item shooter far right. Three reserves. Coin by left.
+4379 51 32 8 12/66 1 8 L1|Renekton Qiyana Jhin Elise Leona|Bench nearly full with pair on right. Opponent reaches nine. Carry still right.
+4429 51 32 8 12/66 1 8 L1|Galio Gragas Swain _ Yorick|Vs level nine Vic1. Only three held including pair right. New shop.
+4479 52 19 8 14/66 19 8 L2|Jhin Ekko Senna Olaf Aurora|Bench empty and geared shooter now left. Faces steelo of bora on 0/30.
+4529 53 3 8 16/66 7 8 L3|_ Xayah Galio Yone Yunara|Boy Band now active with three extra figures showing items. One reserve left.
+4559 53 3 8 16/66 7 8 L3||Same shop. Fights Yeso. Pressure concentrated left. Another player also at three HP.
+4579 53 0 8||Screen turns gray. Sidebar drops below zero. Spectates remaining players.
+5034 53 0 8||Eighth-place banner after spectator interval.

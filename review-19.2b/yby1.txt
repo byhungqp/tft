@@ -1,0 +1,120 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+355 11 100 1||Encounter text announces all prismatic augments and three different one-cost units. RRQ YBY1 is in the bottom seat.
+375 12 100 1 - - 1||Single K/DA unit on lower left. Two bench units.
+385 12 100 1 - - 1||Two white orbs on board. Damage panel shows 509.
+396 13 100 2 0/2 2 2|Ziggs Zoe Kayn Elise Elise|Two True Damage on the left and four units on bench.
+416 13 100 2 0/2 0 2|_ _ Kayn Elise Elise|Ziggs and Zoe slots cleared. Planner shows Lux, Renekton and Braum. Hovers Renekton.
+430 14 100 3 0/6 2 3|Yunara Neeko Varus Sett Yunara|Three units on left, Tear in tray. Evelynn unlock prompt shows 3/3. Seven pieces on bench.
+441 14 100 3||Scouts seoll with two Swiftstriker and two Arcanist.
+455 14 100 3 0/6 1 3|Yunara _ Varus Sett Yunara|Neeko gone, three K/DA active. Bow and Tear visible. Six on bench.
+470 21 100 3||Prismatic offers include dice rewards, Hedge Fund and Nhân Bản, which copies a random fielded champion after player combat. Outer refresh buttons dim.
+471 21 100 3||Middle rerolled into Cố Gắng Lật Kèo. Team gains 4 HP and 0.4% attack speed per point of player HP lost.
+472 21 100 3 2/6 3||Middle selection animation, other two cards fade. New icon persists on board. Supports the missing-HP augment.
+475 21 100 3 2/6 3 2|Katarina Zoe Renata_Glasc Zoe Evelynn|Augment menu closed. Eight bench units including pairs. Two on board. Tear, Bow and Rod in inventory. Exact augment click unseen.
+490 21 100 3 2/6 11 3|Katarina Zoe Renata_Glasc Zoe Evelynn|Down to one reserve. Fields three on left with two Bruisers. Bank rises from 3 to 11, shop unchanged.
+505 21 100 3 2/6 11 3||Planner shows Olaf, Gnar, Taric and Graves. Hovers Yone.
+520 21 100 3 2/6 11 3|Katarina Zoe Renata_Glasc Zoe Evelynn|Fights COACHTFT Asta1. One on bench. Same bank.
+541 21 100 3||Views the Yeso and ZETA yatsuhashi fight after own combat.
+550 21 100 3||Still watching Yeso. Asta1 at 96, YBY1 still at 100.
+565 22 100 3||Scouts seoll with a two-star Kobuko. Nearly full enemy bench.
+580 22 100 3||Scouts Asta1 with two Hyperpop. Seven seconds to lock.
+595 22 100 3 4/6 20 3 W1|Kayn Annie Katarina Renekton Kennen|Fights Yeso on left with empty bench. Level three into level four. Reaches 20.
+610 22 94 3||Six HP lost. Switched to opponent view.
+640 23 94 4 0/10 30 0 L1|Draven Yunara Renata_Glasc Syndra Lillia|Completely empty board and bench at 30 gold with ten seconds left. Reads Renata ability.
+650 23 94 4||Checks seoll’s Hyperpop board at lock.
+655 23 94 4 0/10 30 0 L1|Draven Yunara Renata_Glasc Syndra Lillia|Combat starts against Vic1 with no allied units visible. No change to shop or bank.
+670 23 88 4||Watches steelo of bora and ZETA yatsuhashi after losing six.
+695 24 88 4 - - - L2||Component carousel. YBY1 starts from bottom. Bow, Tear and Rod visible in tray.
+720 24 88 4||Returns to lower edge with a unit carrying a dark glove-shaped icon. Next tray is consistent with Sparring Gloves.
+730 25 88 4 2/10 42 0 L2|Sett Varus Lillia Annie Syndra|Again zero of four and no bench. Fourth component visible. Yeso and steelo level to five.
+745 25 88 4||Scouts a two Hyperpop, two Swiftstriker board with seven seconds left.
+755 25 88 4||Watching seoll at combat start. No home board visible here.
+780 25 82 4||Another six HP lost. Watches a three Beach Pop fight.
+805 26 82 4||Scouts a five-unit opponent with two Classical. Ten seconds remain.
+830 26 76 4 4/10 50 - L4|Varus Karthus Briar Katarina Qiyana|Loses six to ZETA yatsuhashi. One entry at 186 on damage panel. Bank reaches 50, four losses in a row.
+860 27 76 5 0/20 51 5 L4||Leveled for Krugs. Five units right, two Juggernauts, two matching frontliners. Drags a one-cost on bench.
+890 27 76 5||Checks a three Hyperpop board. Extra Tear and Sword visible on that board. Ownership unclear.
+910 31 76 5 2/20 56 5 L4|_ _ _ _ Annie|Five across row one. Four empty shop slots. Hovers Viego tooltip. Multiple components unused.
+920 31 76 5 2/20 51 5 L4|_ _ _ _ _|All shop slots cleared. Two Juggernaut and two Duelist. Eight benched including repeated pairs.
+940 31 76 5 2/20 51 5 L4||Against Asta1. Eight reserves, including two matching pink units. No net change to gold.
+965 31 76 5 2/20 51 5 L4||Combat ending with units in top right. Next streak shows a win.
+980 32 76 5||Three prismatic options. Left rewards isolated allies. Middle Diamond Ticket offers 45% chance of a free refresh. Right offers recurring champion and gold packages.
+985 32 76 5||Same three options remain on screen. Middle reroll button dim.
+995 32 76 5 - - 5||Hides augment choices to inspect board and eight bench units. All five units forward, including two pairs.
+1002 32 76 5||Scouts seoll while deciding.
+1006 32 76 5 4/20 62 5 W1|Zoe Briar Gragas Olaf Draven|New outer choices. Left is Thức Tỉnh Linh Hồn. Right card Đam Mê Kiếm is highlighted in the selection animation. Offers four B.F. Swords and 4% extra attack speed per Sword as written on card.
+1007 32 76 5 4/20 62 5 W1||Blue orbs appear. Right card fades last. Two augment icons.
+1010 32 76 5 4/20 61 4 W1|Zoe Briar Gragas _ Draven|Olaf slot now empty. Upgrade animation left. Two Tears and multiple Swords in tray. Four of five deployed.
+1030 32 76 6 0/36 40 6 W1|Zoe Briar _ _ _|Level six into Yeso. Four Juggernaut and two Illbeats. Back-left carry with two matching orange item icons. Several reserves. Gragas and Draven slots gone.
+1055 32 65 6 0/36 50 - L1|_ Briar _ _ _|Loses 11. Just one bench piece, returns to 50. Top damage about 3100.
+1085 33 65 6 6/36 50 6 L1|_ Katarina Sett _ _|Four forward and two left rear. Carry now has three items. Four Juggernaut, two Illbeats and two Trickshot. Five on bench.
+1110 33 65 6 6/36 51 6 L1|_ Katarina Sett _ _|Fights WithoutYou. Rear pair left while melee engages right. Four reserves.
+1135 34 65 6 - - - W1||During carousel checks a five Beach Pop player’s augment panel. Reads Flexible. These are the opponent’s augments.
+1160 34 65 6||Checks seoll’s Hyperpop board and augment list. The carousel selection is off camera.
+1185 35 65 7 0/60 39 7 W1|Ekko Gnar Jax Amumu Karthus|Levels to seven. Five Juggernauts in front. Two Illbeats and two Trickshot. Two back left and two benched.
+1215 35 65 7 0/60 40 7 W1|Ekko Gnar Jax Amumu Karthus|Against steelo of bora. Left carry now has a green item with two identical orange items. One reserve. Sword visible on adjacent unit.
+1245 36 65 7 2/60 41 7 W2||Moves a two-cost, inspects Kai’Sa. Four Juggernaut and three Trickshot now. Three ranged units behind four forward. Blue Zac forward.
+1275 36 65 7 2/60 45 7 W2|_ Amumu _ Galio _|Reads Collab tooltip and checks a planner showing Braum, Vayne and Zac during fight. Bank up four net.
+1305 37 65 7 4/60 48 7 W3|_ Bard Neeko Evelynn _|Vayne panel open. Three wins. Another Zac on bench, four forward, carry on left.
+1326 37 65 7||Scouts WithoutYou fighting Wolves. Enemy side has three Juggernaut.
+1346 41 65 7 6/60 71 7 W3|Karthus Renekton Samira Amumu Sett|Four central frontliners, three ranged units clustered left. Five benched including Zac. Yeso reaches eight.
+1366 41 65 7 6/60 74 7 W3|Karthus Renekton Samira Amumu Sett|One rear unit now in opposite corner. Orange item under cursor. Item icons redistributed across two left units. Four reserves.
+1391 41 65 7 6/60 74 7 W3|Karthus Renekton Samira Amumu Sett|Fights seoll with itemized ranged pair on left. Three bench units shifted to far right and one remains left.
+1406 42 53 7 - - - L1||12 HP loss. Third prismatic menu opens.
+1411 42 53 7||Offers a radiant item armory, a random powerful reward or Thief’s Gloves. Cursor on right refresh.
+1412 42 53 7||Right offer changed to Chỉ Một Con Đường III. Left and middle unchanged.
+1417 42 53 7 8/60 84 7 L1||Left and middle also refreshed. Selection animation highlights To Lớn & Mạnh Mẽ, giving 225 HP and 10% max HP. Other options show omnivamp and the right card from prior view.
+1419 42 53 7 8/60 86 7 L1|K’Sante Briar Zoe Kai’Sa Gragas|85/85 gold tracker appears at 86 gold with a deployment cap warning. Three reserves. Four Juggernaut and three Trickshot.
+1431 42 53 7 8/60 86 7 L1|K’Sante Briar Zoe Kai’Sa Gragas|24 seconds left. Two carriers left, single backliner far right. Zac on right of frontline.
+1441 42 53 7||Scouts steelo of bora’s level eight board showing three Heartsteel.
+1451 42 53 7 8/60 83 7 L1|K’Sante Briar Zoe _ Gragas|Kai’Sa slot gone. Four bench units. Left pair moved to right and lone backliner to left. At this instant the bank is two below 85.
+1466 42 53 7 8/60 86 7 L1|K’Sante Briar Zoe _ Gragas|Bank back to 86 during combat against WithoutYou. Three on bench. Carriers remain right. The exact sale is unconfirmed.
+1486 42 53 7 8/60 87 - W1||Wins with seven, no HP loss. Top damage around 6300.
+1501 43 53 7 46/60 53 7 W1|_ Ezreal Camille Elise _|36 XP above the natural two since 4-2. Three Rock now active. Winged figure at left, ranged pair back left. Five reserves. Yeso hits nine.
+1502 43 53 7 46/60 53 7 W1||Unit drag and sell prompt visible. A sale cannot be confirmed from the prompt.
+1511 43 53 7||Scouts Yeso’s level-nine board. Eleven seconds remain.
+1521 43 53 7 46/60 53 7 W1|_ Ezreal Camille Elise _|Winged figure now center. Five units on bench. Two itemized units still left.
+1531 43 53 7 46/60 53 7 W1||Fights WithoutYou again. The two itemized units split, one on each rear side.
+1546 43 53 7 46/60 53 7 W1|_ Ezreal Camille Elise _|Right carry isolated, enemy tracker at 45/60. Same bank and shop.
+1576 44 42 7 - - - L1||Down 11. Component carousel. Starts bottom, facing Cloak and Bow.
+1596 44 42 7||Returns toward bottom edge. Specific component obscured.
+1606 45 42 8 0/68 36 7 L1|Ahri Draven Shyvana Lillia Mel|Now eight, with seven fielded. Two-star animation over rear-left unit. Three Rock and two Trickshot. Four reserves.
+1616 45 42 8 0/68 11 8 L1|Viego Illaoi Lucian Jax Lillia|25 net gold lower in ten seconds. Eight of eight, new two-star animation on isolated right. Three Trickshot, three Rock. Five benched.
+1626 45 42 8 0/68 1 8 L1||Two seconds before lock. Four Trickshot and four Juggernaut with two Illbeats. Three Rock dropped. Two ranged units per side. Six bench units and a two-gold drag prompt.
+1636 45 42 8 0/68 5 8 L1|Galio Malzahar Lillia Illaoi _|Fighting Asta1. Bench down to four. Both main carries firing from left at combat start.
+1646 45 42 8 0/68 5 8 L1||One carry has moved to right during combat. Bench pair also shifted right. Same shop.
+1671 46 28 8 2/68 0 8 L2|Kayn Draven Xayah Amumu Yuumi|14 damage taken. Adds Tango and three Pentakill. Four Trickshot and four Juggernaut retained. Two red circles together on right.
+1696 46 28 8 2/68 0 8 L2|Bard Leona Amumu Xayah Gragas|Fights ZETA yatsuhashi. Highlighted pair now on left with a third carry. One unit on far right. Three reserves. Changed shop despite identical bank.
+1721 46 20 8 - - - L3||Another eight HP gone. Switches to watch Vic1 and Asta1.
+1741 47 20 8||Scouts level-nine Yeso during PvE. Three Jazz and three Rock visible on opponent.
+1761 47 20 8 4/68 6 8 L3|Varus _ Vi Yunara Lucian|Loot scattered. Four Trickshot, four Juggernaut, Tango, three Pentakill and two Illbeats. Five benched. Top damage 2814.
+1781 51 20 8 6/68 5 8 L3|K’Sante Zeri Mel ? Vayne|An armory bar at bottom. Three back left and one right. Frontline rightmost unit separated. Three benched. Vayne offered in fifth slot.
+1801 51 20 8 6/68 0 8 L3|K’Sante Zeri Mel _ _|Both right shop slots gone. Two matching blue units on bench plus one spare ranged unit on right. Against steelo of bora.
+1821 51 20 8 6/68 2 - W1|K’Sante Zeri Mel _ _|Wins. Damage panel led by Vayne at 10,183 followed by 6,451. Two matching reserves still left.
+1841 52 20 8 8/68 10 8 W1|Nidalee Kayn Shyvana Kennen Lucian|Reaches ten. Spare on right gone. Three itemized or linked units grouped left, small unit far right.
+1866 52 20 8 8/68 10 8 W1|Nidalee Kayn Shyvana Kennen Lucian|Group now right, one ranged unit isolated left. Both reserves still on left.
+1891 52 20 8 8/68 11 8 W1|Nidalee Kayn Shyvana Kennen Lucian|Combat against seoll. Group back on left and lone unit right. Same shop.
+1911 52 20 8 8/68 12 - W2|Nidalee Kayn Shyvana Kennen Lucian|Second win. Two matching reserves held.
+1936 53 20 8||Scouts ZETA yatsuhashi’s five Beach Pop board at five seconds. Opponent stacked on viewer’s right.
+1961 53 20 8 10/68 19 8 W2|Aurora Galio Garen Zac Yuumi|Instead fights WithoutYou. Rear trio on right with a lone unit on left. Still holds matching reserves.
+1986 54 20 8 - - - W3||Completed-item carousel. Stands at bottom edge.
+2006 54 20 8 - - 8||Own board again. New item-bearing unit beside two reserves. Three rear right, one left. Specific item unclear.
+2031 55 20 8 12/68 32 8 W3|Gnar Ashe K’Sante Kai’Sa Elise|Six seconds left. Two carries far right, red unit near center and small unit alone on left. Original reserve pair remains.
+2061 55 20 8 12/68 33 8 W3|Gnar Ashe K’Sante Kai’Sa Elise|Against steelo of bora. Two remaining carries now left and center. Same shop.
+2086 56 20 8 14/68 41 8 W4|Karthus Malzahar K’Sante Malzahar _|Four wins. Pair gone. One purple reserve. Three grouped right, four in front with one separated.
+2111 56 20 8||At lock, sees mirrored group on left. Opponent traits showing. Three players besides YBY1 remain.
+2131 56 20 8 14/68 44 8 W4|Karthus Malzahar K’Sante Malzahar _|Fights Yeso. One surviving carry visible on right. Still level eight.
+2156 57 5 8 16/68 53 8 L1|Senna Lillia Yorick Varus Viego|Lost 15. 52 XP to nine with 53 gold before PvE. Three back left and one right. One reserve.
+2176 57 5 8 16/68 56 8 L1|Senna Lillia Yorick Varus Viego|Three reserves, loot beam, leading damage 4593. Still at eight.
+2196 61 5 9 - - 9 L1||Level nine, bench empty. Three Rock active again. Item armory includes Bloodthirster, Deathblade, Sunfire Cape and Blue Buff. Winged figure right.
+2216 61 5 9 2/68 1 9 L1|Jhin _ Viego _ Vayne|Into WithoutYou. Center front, stacked left rear, two separate units right. Three orange or green item icons on the far-left unit. Vayne still offered but only one gold.
+2236 61 5 9||Finisher animation. Next view confirms YBY1 survived. Three players left.
+2261 62 5 9 4/68 0 9 W1|Leona Garen Vi Camille Galio|Empty bench. Four Trickshot, four Juggernaut, three Rock, three Pentakill, Tango and two Illbeats. Four rear units on left half and one far right.
+2286 62 5 9 4/68 1 9 W1|Leona Garen Vi Camille Galio|Fights seoll. Vayne positioned toward lower right. Same shop.
+2301 62 5 9 4/68 1 9 W1||Opponent tracker at 506/600. Backline spread across both halves. Frontline still alive.
+2316 63 5 9 6/68 0 9 W2|Kennen Xayah Neeko Leona Ahri|Two consecutive wins at 5 HP. Only Yeso at 14 HP remains. Bench empty, main carries on left. Blue tank to right of central group.
+2341 63 5 9 6/68 0 9 W2||Three seconds left. Winged unit moved to far right. Three-gold drag prompt over left backline, placement grid visible.
+2351 63 5 9 6/68 3 9 W2|Kennen Xayah Neeko Leona Ahri|Fights Yeso. Main trio now grouped right, small unit left. Winged unit on left. Gold up three, shop unchanged. Level nine into ten.
+2357 63 5 9 6/68 3 9 W2||Fight still underway. Right-side carries firing. No reserves visible.
+2366 63 - 9||Finisher animation.
+2377 63 - 9||HẠNG 2 result screen. RRQ YBY1 second behind Yeso. Nine unit portraits including two-star Vayne and Zac. Game duration shown as 33:50.

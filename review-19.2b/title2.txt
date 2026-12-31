@@ -1,0 +1,59 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+3337 11 100 1||Opening encounter with random emblems indicated.
+3347 12 100 1||Opens saved team planner. Multiple templates visible.
+3357 12 100 1 - - 1||Fights on left. Two reserves. K/DA emblem and Tear in tray.
+3377 13 100 2 0/2 0 2|Kayn _ Neeko Ziggs _|Two melee left, three reserves. Deployment cap message.
+3407 14 100 3 0/6 11 3||Grid visible. Three left, two benched. K/DA emblem and Tear.
+3417 14 100 3 0/6 10 3|_ Olaf Gnar _ _|Three reserves. Two on front left, third behind.
+3457 21 100 3||Scouts blue arena at first augment. Selection obscured.
+3487 21 100 3 2/6 20 2|_ Ziggs Olaf Gnar Lux|Two of three deployed. Empty bench. Emblem, Tear and Vest in tray.
+3497 21 100 3 2/6 20 3||Three fighting now, two up front and one rear. Same shop.
+3547 21 100 3 2/6 20 3||Tournament pause overlay during combat. Still paused at 1:00:37.
+3697 22 94 3 4/6 21 3 L1|_ _ _ _ _|Three K/DA, enemy units grouped center on blue board. One loose Tear.
+3747 23 89 4 0/10 28 3 L2|Katarina Lillia Taric Renata_Glasc _|Inspects K/DA emblem on Qiyana. One open slot and two reserves.
+3777 23 89 4 0/10 30 - L2||Fights on left. No reserves left, 30 gold.
+3837 24 82 4 - - - L3||Scouts LILBEATS with two shooters left. No carousel pick verified.
+3887 25 82 4 2/10 34 4 L3|Bard Renekton Neeko _ _|Three True Damage, three K/DA. Counter 0/30. Fighting far left, two reserves.
+3907 25 82 4 2/10 31 - L3|_ Renekton _ _ _|Two more slots clear, Bard and another unit join bench.
+3937 26 77 4 4/10 43 4 L4|Varus Lillia Varus Olaf Taric|Counter 26/30. Four on front left. Three benched including Bard.
+3967 26 77 4 4/10 43 4 L4||Holds cash and shop during combat. Fighting right of center.
+4017 27 71 5 0/20 50 5 L5|Zoe Renekton Kayn ? _|Three True Damage. Five in forward line tilted right. Two reserves.
+4067 31 71 5 - - - L5||Scouts pink-haired opponent on green arena. Enemy bench has several matching units.
+4117 32 62 5 - - - L6||Training Dummy, Money Hungry-style マネースタンド and right combat offer. Third icon seen later.
+4157 32 62 6 - 52 6 L6|Malzahar _ Neeko Qiyana _|Four K/DA. Counter 90/100. Three central front, one geared far right and two left behind. Four reserves.
+4187 32 62 6 - 50 6 L6|Malzahar _ Neeko _ _|Qiyana gone. Five reserves. Counter passes 100 during combat.
+4237 33 54 7 - 47 7 L7|_ Renata_Glasc ? _ ?|Five K/DA, two Jazz, five forward with stacked unit right. Two in rear right. Five reserves. True Damage counter gone.
+4297 34 42 7 - - 7 L8||After 12 lost. Checks home. Two rear right, three reserves left.
+4347 35 42 7 - 67 7 L8|Lillia Braum Lillia Braum Ekko|Moves itemized unit and rear line to left. Reads Bow. Three reserves.
+4407 36 42 7 - 52 7 W1|Senna Olaf Qiyana _ Nasus|First win after eight losses. Four forward and three left rear. Two reserves right.
+4467 36 33 7 - 52 - L1||Lost nine. Opposing backline survives on both sides.
+4507 37 33 7 - 46 7 L1|_ Qiyana Qiyana Bard Renata_Glasc|Three Jazz and four K/DA. Now loaded unit right rear. Four benched. Blue orb.
+4527 41 33 8 0/68 13 8 L1|? ? Mel Syndra Renekton|Reads K/DA fan club. Ahri right with three items. LILBEATS active.
+4547 41 33 8 0/68 2 8 L1|Garen ? Swain Zoe Karthus|Cloak tooltip. Five forward, isolated rear left and loaded pair right. Five reserves.
+4577 41 33 8 0/68 7 - W1||Wins first fight at eight. Three Jazz, five K/DA. Four bench pieces.
+4597 42 33 8||Portable Forge, Glass Cannon II and a random emblem option shown. Anvil icon later visible.
+4627 42 33 8 4/68 1 8 W1|? ? Sett ? ?|One solo front with items, four units one row back, Ahri and Yuumi right. Two matching reserves.
+4677 42 33 8 4/68 2 - W2||Ahri survives bottom right. Second win. Four reserves.
+4717 43 33 8 8/68 0 8 W2|_ Viego Bard Jhin Ezreal|Both carries shifted to left. Three items each. Far right solo backliner. Three reserves.
+4757 44 33 8 - - - W3||Waits at bottom. Several Tears, Rod and Sword on ring.
+4807 45 33 8 12/68 14 8 W3|Zed Swain Draven Amumu Graves|Same left carry pair. Three items on forward center. Two reserves.
+4857 45 33 8||Scouts seven Ionic Spark as opponent teleports.
+4907 46 33 8 16/68 22 8 W4|Lux Olaf Malzahar Ekko Lux|Fights on green arena. Loaded pair now bottom right. Two reserves.
+4957 47 33 8 20/68 28 8 W5|_ ? Annie Amumu ?|Inspects Yuumi with K/DA emblem, green item and another item. One back left, duo right. Three on bench.
+5007 51 33 9 2/68 - 9 W5|Bard Amumu Sett Varus Ahri|Hovers Sterak’s Gage over rear left unit. One reserve.
+5017 51 33 9 2/68 5 9 W5||Both carries right. Still five K/DA and three Jazz. One reserve.
+5057 52 33 9 6/68 11 9 W6||Carries back left, far right unit highlighted. Front clustered center.
+5087 52 33 9 6/68 3 9 W6|Qiyana _ ? K’Sante Briar|Both carries now right during combat. Empty bench.
+5107 52 17 9 6/68 0 - L1|Qiyana _ ? _ Briar|Loses 16 after six wins. K’Sante on bench.
+5137 53 17 9 10/68 3 9 L1|? Viego ? ? Vi|Keeps pair in right corner. Five central forward, two separated left. K’Sante held.
+5187 54 6 9 - - - L2||Lost 11. Completed item carousel. Moves in from bottom.
+5227 55 6 9 14/68 0 9 L2|? Graves Gragas Amumu K’Sante|Reads Manager Emblem. Two reserves left. Ahri and Yuumi still on right.
+5267 55 6 9 14/68 0 9 L2||Surviving pair attacks forward. Same shop. Two reserves.
+5307 56 6 9 - - - W1||Scouts seven Beach Pop with instrument formation leaning toward upper right.
+5357 57 6 9 22/68 7 9 W2|Jhin Qiyana ? Syndra ?|Two reserves left, main tank centered. Right pair and separate left shooter.
+5397 61 6 9 26/68 8 9 W2|Amumu ? ? Gragas ?|Two-star animation on left-center front. Reads ability panel. One reserve.
+5447 61 6 9 26/68 4 - W3|Amumu ? ? Gragas _|Fifth slot gone. Combat over. Top damage 6509.
+5507 62 6 9 - 10 9 W3|Xayah Gnar Yuumi Garen ?|Empty bench. Pair fires from right, enemy disco ball enters center.
+5557 63 6 9 - 18 9 W4|Ahri ? ? Syndra ?|Group shield effects on both rear corners. Two itemized units right. Empty bench.
+5607 63 - 9||Eliminated. Spectates other two players.
+5737 63 -||Postgame standings confirm ZETA title third.

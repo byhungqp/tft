@@ -1,0 +1,66 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+6454 11 100 1||Akali encounter makes first augment prismatic. Same lobby as title game three after restart.
+6474 12 100 1 - - 1||Solo unit center, orb above. Empty bench.
+6514 13 100 2 0/2 0 2|Ziggs Kayn _ Ziggs _|Two melee fighting together. Four reserves. Two Ziggs in shop.
+6539 14 100 3 0/6 0 3|Annie _ Zoe Elise Varus|Two melee ahead of far left shooter. Four reserves including pair.
+6569 14 100 3 0/6 0 -||Bench now five. Same shop. Rod, Bow and Tear visible.
+6574 21 100 3||Prismatic screen. Left crown with Deathcap, Bard and Jax. Middle offers copies. Right scales health and attack speed with missing HP.
+6594 21 100 3 - - 3||Choice panel minimized. Two forward left and one rear left. Five reserves.
+6599 21 100 3||Looks at title’s formation on pink arena.
+6614 21 100 3 2/6 3 3|Taric Kayn Katarina Gnar Karthus|Icon matches right offer. Five held. Same left formation.
+6634 21 100 3||Scouts Kawaii Tsukiko fight. Eight reserves on viewed board.
+6659 21 100 3||Watches fight on grass arena. One opponent already at 94 HP.
+6694 22 95 3 - - - L1||Scouts pink arena with three enemies at right.
+6709 22 95 3 4/6 11 - L1|_ _ _ _ _|Fights Kawaii Tsukiko. Two allies visible on left. Five reserves, two left and three right.
+6754 23 90 4 - - - L2||Checks ZETA title on pink arena. Three Pentakill and two casters.
+6769 23 90 4 0/10 24 - L2|Bard Camille Varus Swain Kayn|Empty bench. Shop locked. One shooter far left and a unit in middle of fight. Faces Cleanuser.
+6799 23 84 4 - - - L3||Down six. Checks title’s fight against T1.
+6814 24 84 4 - - - L3||At bottom of carousel with Bow icon. Several components still available.
+6849 25 84 4 2/10 32 3 L3|Bard Camille Varus Swain Kayn|Same locked shop. Two forward and one rear left. Empty bench. Two Juggernaut.
+6864 25 84 4 2/10 32 3 L3||Still one open slot with three seconds left.
+6914 26 78 4 4/10 44 - L4|Bard Camille Varus Swain Kayn|Same shop, now unlocked. Empty bench at start of round.
+6964 26 72 4 - - - L5||Down six. Watches T1 and steelo of bora fight.
+7014 27 72 4 6/10 45 4 L5|_ _ _ _ _|Three Rock, three up front, one rear right. Three held left.
+7069 31 72 5 2/20 50 5 L5|_ Illaoi Neeko Sett _|Three True Damage. Tracker 0/30. Itemized red shooter left. Four held including pair. Fights T1.
+7094 31 62 5 - - - L6||Lost ten. Scouts fight with three Heartsteel and eight reserves.
+7104 31 62 5||Opens caster trait tooltip while scouting title’s fight.
+7114 32 62 5 - - - L6||Three random emblems plus Reforger and four gold, scaling damage, or random prismatic plus seven gold.
+7119 32 62 5 4/20 70 5 L6|Lillia Katarina Olaf Syndra Qiyana|Coins and extra augment icon consistent with right offer. Tracker 26/30.
+7124 32 62 5 4/20 70 5 L6||Inspects Shojin combination using Sword and Tear.
+7139 32 62 5 4/20 70 5 L6||Moves fourth reserve right. Same shop.
+7144 32 62 5 4/20 70 5 L6|Lillia Katarina Olaf Syndra Qiyana|Tracker 26/30. Three front and two rear left. Same bench. Additional augment icons.
+7159 32 62 6 0/36 52 6 L6|_ Katarina _ Syndra Qiyana|Level six. First and third slots cleared. Holds five at combat start.
+7199 32 51 6 - - - L7||Now level six and down 11. Scouts fight on pink arena.
+7244 33 51 6 10/36 50 6 L7|Renata_Glasc _ Gragas _ _|Fights WithoutYou. Tracker 56/60. Two purple matching reserves at right. One item on second shooter.
+7294 34 40 6 - - - L8||Moves in from lower right at carousel. Rod, Tear and Bow visible.
+7334 35 40 6 27/36 52 6 L8||Tracker 90/100. Four units forward left, two rear left. Drag on bench. Four held.
+7374 35 40 6 32/36 51 6 L8|Viego Katarina Lillia Sett _|Tracker 94/100. Two held. Fights level seven on pink arena.
+7424 36 30 7 3/60 71 7 L9|Yunara Kai’Sa Renekton Braum Camille|Synthwave active. Six abreast in front and geared shooter far left back. Empty bench.
+7469 36 21 7 3/60 71 - L10||Tenth loss. Same shop. Three coins indicated by bench.
+7504 37 21 7 8/60 85 7 L10|Malzahar _ Draven Senna _|Backline split. Three-item red shooter left. Single item right. Bench empty.
+7529 41 21 8 2/68 3 8 L10|Ekko Alistar Camille Bard Graves|Level eight rebuild. Two front, six behind. Five held. Alistar pair indicator. Two Jazz.
+7559 41 21 8 2/68 4 8 L10|Graves _ Taric Lillia Gnar|Fights level six Kawaii Tsukiko. Three Rock. Coins on ground. Bench cleared.
+7589 42 21 8 - - - W1||Silver offers show two Belt items, team health per ally in back two rows, or 18 gold with coin flip. Next icon matches middle.
+7594 42 21 8 4/68 4 8 W1|Graves Nasus Kai’Sa Sett Lillia|Six across front plus large winged figure. Red shooter left and cloaked unit right. One reserve.
+7624 42 21 8 4/68 0 8 W1|_ Nasus Kai’Sa Sett Lillia|Graves slot gone. Empty bench. Rear corners swapped. Three items on red shooter right.
+7669 43 21 8 6/68 7 8 W2|Alistar Qiyana Bard Ashe Samira|Frontline mirrored. Winged unit now left. Other rear unit moves inward. Alistar pair indicator.
+7719 43 21 8||Scouts six-unit trait on another board as Kawaii fights WithoutYou.
+7739 44 21 8 - - - W3||Approaches component carousel from bottom right. Several swords and Tear still visible.
+7749 44 21 8||Checks Kawaii’s board. Six forward, one fully equipped at top left.
+7794 45 21 8 - - - W3||Scouts pink arena. Enemy has three copies of same trait and three items on a rear corner unit.
+7809 45 21 8 8/68 14 8 W3|Senna Yuumi _ Ekko Ziggs|Vs Cleanuser. Loaded red shooter back right, cloaked ally central. One held.
+7849 46 21 8 10/68 22 8 W4|Braum Yuumi Yuumi Renata_Glasc Qiyana|Three Rock, two Jazz and large winged ally at right. One reserve. Two Yuumi offered.
+7904 46 21 8||Checks T1’s combat. Health unchanged.
+7949 47 21 8 12/68 41 - W5|Renekton Kennen Senna Galio Senna|Five straight wins. One unit and an object on bench. Galio shows pair marker.
+8004 51 21 8 14/68 46 8 W5|K’Sante _ Braum _ _|Two loaded ranged units now together on left against T1. Winged ally in opposing corner. One held.
+8054 52 21 9 0/68 0 9 W6|_ _ Annie Neeko Elise|Ninth unit center rear. Red shooter left and cloaked ally right. One held. Vs steelo of bora.
+8104 53 21 9 2/68 2 9 W7|Zoe Lucian Renekton _ Shyvana|Corners swapped. Center rear unchanged. Alistar upgrade notification on sidebar for another player.
+8149 53 21 9 2/68 2 9 W7||Red shooter back left in combat against WithoutYou. One reserve. Shop unchanged.
+8169 54 21 9 - - - W8||Completed items orbit. Approaches from bottom. Six players alive.
+8194 55 21 9 4/68 4 9 W8|Amumu Locke Jhin Twisted_Fate Senna|Three held including matching pair. Red shooter left. Coins in air.
+8214 55 21 9 4/68 4 9 W8||Bench now empty. Drags front unit right. Red shooter now right. One-gold sale prompt.
+8239 55 21 9 4/68 4 9 W8|Leona Nunu_&_Willump Sett Neeko Karthus|New shop. Rear corners swapped again against steelo of bora. Coins on ground.
+8274 56 8 9 6/68 0 9 L1|Dr._Mundo Yuumi Kai’Sa Nunu_&_Willump Briar|Five players alive. Single reserve in hand. Red shooter left and small pink unit far right.
+8319 56 8 9 6/68 5 9 L1||Same shop, empty bench. Damage panel leader 9926. Rear center and right exchanged. Vs steppy.
+8334 56 0 9||Grayscale. HP shows minus four before normalization. Title also out.
+8614 56 0 9||Final table shows YBY1 fifth and title sixth. Pyke tooltip shows Jeweled Gauntlet, Deathcap and Steadfast Heart.

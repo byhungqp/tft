@@ -1,0 +1,49 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+9677 11 100 1||Opening encounter. RRQ YBY1 in lobby.
+9707 12 100 1||Reads Sona unlock in planner at 0/20.
+9737 13 100 2 0/2 1 2|Kayn Ziggs _ Katarina Ziggs|Matching front pair. Six held, another pair on right.
+9767 14 100 3 0/6 0 3|Kayn Yunara _ Illaoi _|Two forward, one back left. Seven held including two pairs.
+9807 21 100 3 - - 3||Five artifact offers including Infinity Force and a blue book. Two items on rear left. Three pairs held.
+9827 21 100 3 2/6 1 3|Olaf Jinx Gnar Olaf _|Two-item holder now leftmost bench, gold-purple item in tray. Eight reserves.
+9867 21 100 4 0/10 1 4||Fights YBY1, carries right, five bench pieces and two pairs. Same shop.
+9917 22 100 4 2/10 4 4 W1|Illaoi Nasus Kai’Sa ? Gnar|Loaded carrier rear left. Two central front on purple arena. Five held.
+9967 23 100 4 4/10 15 4 W2|Katarina ? Katarina Briar _|Two front central, two rear right. Three reserves. Artifact on front.
+10017 24 100 4 - - - W3||Scouts K/DA huddled upper right. Pick unclear.
+10067 25 100 5 0/20 19 5 W3||Three Beach Pop. Two front left separated from three around instrument right. Three benched.
+10117 26 95 5 2/20 28 5 L1|K’Sante Yunara Varus Lillia Ziggs|All five around instrument on left after taking five. Two reserves.
+10167 26 95 5 2/20 23 - W1|_ _ _ Lillia Ziggs|Three shop slots cleared. K’Sante on bench. Reads K/DA ability. Top damage 4452.
+10217 27 95 5 4/20 31 5 W1|? Kayn Neeko Renata_Glasc _|Two front center, three right. Eight reserves including two matching units.
+10257 31 95 5 6/20 41 5 W1|Yunara Katarina Kayn Briar Elise|Five still around right instrument. Seven held. Tank three items.
+10297 32 95 5 - - - W2||Prismatic options include Investment Strategy+, Power Up and a right artifact-related effect.
+10327 32 95 5 8/20 81 5 W2|? Ekko Malzahar _ Yunara|Left augment icon matches. All five around left instrument. Six benched.
+10357 32 95 5 8/20 81 5 W2||Fights level six. Unchanged shop, six reserves.
+10407 33 87 6 2/36 77 6 L1|_ Lillia Lillia _ Bard|New sixth just outside instrument. Two matching blue units, carry rear left. Five benched.
+10457 34 77 6 - - - L2||Ten lost. Waits at bottom with Tears and Rods visible.
+10497 35 77 6 4/36 88 6 L2|Illaoi Amumu ? Elise Karthus|Same left cluster and instrument. Six reserves including extra sword unit.
+10547 36 64 6 10/36 92 6 L3|Nasus Gragas Jax Olaf Taric|13 lost. Instrument preview right, seven reserves.
+10597 36 64 6 22/36 83 6 L3|Nasus Gragas Jax _ _|XP up 12, last two slots gone. Fight ends toward left. Two matching pairs held.
+10647 37 53 7 0/60 85 7 L4|Malzahar Nasus Kayn Draven _|Two pink reward icons. Four Beach Pop. Six reserves including pair on right.
+10687 41 53 7 2/60 88 7 L4|Draven _ Ezreal _ _|Extended center front, two rear left. Seven reserves. One fully loaded shooter.
+10737 42 39 8 0/68 51 7 L5|_ Lillia Gnar Amumu Mel|14 HP lost. Seven of eight, two big units marked with red crosses, large item tray and center-left instrument.
+10777 42 39 8 0/68 1 8 L5|Amumu Ezreal Gnar _ Ahri|Four Bodyguard. Three items each on tank, middle and rear left carry. Four reserves. Down 50 gold.
+10807 43 39 8 2/68 16 8 W1|_ ? Briar Nasus Lucian|Itemized tank beside instrument center-left. Winged ally far right. Two reserves.
+10827 43 39 8 2/68 16 8 W1||Moves three pieces including winged ally to right flank. Left cluster tightens.
+10857 43 39 8 2/68 17 - W2||Wins on enemy board. Loaded shooter now on right side.
+10897 44 39 8 - - - W2||Scouts opponent with four Bodyguard and two concentrated right carries. Pickup hidden.
+10947 45 39 8 4/68 28 8 W2|Draven Yunara Lucian Qiyana Yuumi|Three-item rear unit on right. Fights in upper middle on purple arena. Two bench pieces.
+10987 46 39 8 6/68 35 8 W3|_ Renata_Glasc Malzahar Ezreal Shyvana|Instrument moved centrally. Both rear corners occupied. Two held left.
+11037 46 31 8 6/68 35 - L1||Eight lost, same shop. Purple drop graphic near right.
+11047 47 31 8 8/68 43 8 L1|Lillia Swain ? ? Amumu|Main group center-left, winged unit central and secondary tank far right.
+11057 47 31 8 8/68 43 8 L1||Winged ally moved toward right. Two reserves. Main carry left.
+11087 51 31 8 - - 8 L1||Gloves, Bow, Tear and Belt offered. Reads Reforger. Four reserves.
+11127 51 31 8 10/68 63 8 L1|Kai’Sa Nasus Gnar Jax Bard|Fights RRQ YBY1 at home. Two carries left. Three held. Stays eight.
+11177 52 17 9 0/68 0 9 L2|? Swain Syndra Ahri Garen|Lost 14. Nine with no cash. Six grouped left near instrument and three spread rear right.
+11237 53 17 9 2/68 0 9 W1|Swain Senna _ ? Zac|Other three moved forward on right. Left cluster kept. Three bench pieces.
+11287 54 17 9 - - - W2||Bottom of completed item carousel. No exact pickup established.
+11337 55 17 9 4/68 1 9 W2||Eleven-gold drag near left. Two three-item units and a two-item front. Three held.
+11387 56 17 9 6/68 4 9 W3|Bard Vi Kayn Karthus Renekton|Loaded right flank unit, main group left. Three reserves. Three wins.
+11437 56 17 9 6/68 2 9 W3|Renata_Glasc Karthus ? ? Kayn|New shop. Few allies survive on left.
+11487 57 2 9 8/68 8 - L1|Yuumi Amumu _ _ Kai’Sa|15 HP lost. Reads Hand of Justice. Six bench pieces including matching pair.
+11537 61 2 9 10/68 1 9 L1|Senna ? _ Gragas Nasus|Loaded shooter moved to far right. Three reserves. Fights on green arena.
+11587 61 - 9||Spectating with three left. No further personal turns.
+11687 61 -||Day-two overlay now reads 2, 3, 6, 4. Fourth confirmed.

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFT • Set 19 field guide</title>
+<style>
+:root{color-scheme:dark;--fg:#f3f5fa;--dim:#acbcd3;--edge:#334359;--pop:#71ebc6;--card:#162339;--sun:#ffd889}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 "Segoe UI",system-ui,sans-serif;background:#0b1422;color:var(--fg)}
+main{max-width:1180px;padding:24px 22px 54px;margin:auto}
+a{color:var(--pop);text-underline-offset:3px}
+small,.sub,label,summary{color:var(--dim)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(26px,4vw,38px);letter-spacing:-1px;line-height:1.2;margin:5px 0}
+h2{font-size:21px}
+h3{font-size:17px}
+b,strong{color:var(--sun)}
+p{margin-top:7px}
+header,.row,nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+header,.split{justify-content:space-between}
+nav{margin:20px 0 12px}
+button,input,select{font:inherit;color:inherit;background:#1b2b44;border:1px solid var(--edge);border-radius:9px;padding:9px 13px;max-width:100%;min-height:42px}
+button,select,summary{cursor:pointer}
+button:hover,input:hover,select:hover{border-color:var(--pop)}
+:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+button[aria-pressed=true]{color:#0a1b23;background:var(--pop);border-color:transparent;font-weight:650}
+input[type=search]{flex:1;min-width:180px}
+#box{position:sticky;top:0;background:#0b1422f7;padding:6px 0;z-index:1}
+#controls{margin:8px 0}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(335px,100%),1fr));gap:14px}
+article,.panel{background:var(--card);border:1px solid var(--edge);border-radius:14px;padding:16px}
+article:hover{border-color:#4e678c}
+.wide{grid-column:1/-1}
+.badge,.tag{border-radius:6px;background:#213750;color:var(--pop);font-size:14px;padding:3px 8px;display:inline-block}
+.tag{color:#ccd8ee;background:#26314b}
+.over{overflow-x:auto}
+table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:7px;border-bottom:1px solid var(--edge)}
+th{color:var(--dim)}
+tr.hot{background:#235151}
+summary{margin-top:8px}
+label{display:grid;gap:4px;flex:1;min-width:112px}
+label input{width:100%}
+footer{border-top:1px solid var(--edge);margin-top:22px;padding:18px 0}
+.accent{color:var(--pop)}
+#count{font-size:14px;color:var(--dim);padding:8px 0}
+.formation{container-type:inline-size;min-width:0}
+.board{margin:15px 0 10px;padding:2% 0 4%}
+.line{display:flex;margin-top:-1.6%;gap:.45%}
+.line:nth-child(even){padding-left:6.55%}
+.hex{display:grid;place-content:center;text-align:center;line-height:1.12;aspect-ratio:1/1.09;width:12.9cqw;
+ background:#20314a;color:#eff5ff;clip-path:polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%);
+ font-weight:600;font-size:clamp(10px,2.65cqw,18px)}
+.hex small{font-size:.85em;line-height:1.2;color:inherit}
+.hex.long span{font-size:.8em}
+.hex.unit{background:#35506d}
+.hex.carry{background:var(--sun);color:#2b1f0b}
+.hex.change{background:var(--pop);color:#102828}
+.hex.gap{background:#0b1422;color:var(--pop)}
+.boards{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.boards{grid-template-columns:1fr}}
+@media(max-width:420px){.formation{padding:11px 7px}.hex{font-size:2.75cqw}}
+@media(max-width:540px){main{padding:15px 12px}button,input,select{padding:8px 10px}body{font-size:15px}}
+</style></head>
+<body><main>
+<header><div><small class="accent">PRISMATIC TOUR &nbsp; / &nbsp; 19.2b</small><h1>TFT field guide</h1><div class="sub">Offline snapshot · December 31, 2026</div></div>
+<div class="row"><a href="tft-19.2b-round-card.html">Round card</a> · <a href="tft-19.2b-tree.html">Decision tree</a> · <a href="TFT-LIVE.md">Game plan</a> · <a href="game-reviews.md">Reviews</a> · <a href="tft-19.2b-rounds.html">Compare VODs</a> · <a href="https://tactics.tools/explorer-advanced/">Explorer</a> · <a href="https://www.metatft.com/">MetaTFT</a></div></header>
+<nav id="nav" aria-label="Reference"></nav>
+<div id="box"><div class="row" id="bar"><input type="search" aria-label="Search" id="q" autocomplete="off"><select aria-label="Filter or sort" id="sort"></select></div></div>
+<div id="controls"></div><div id="count" role="status"></div>
+<div id="list"></div>
+<footer class="sub">Target first through third. Verify the patch and in-game tooltips. This guide does not read your screen or refresh automatically.</footer>
+</main>
+<script src="tft-19.2b-data.js"></script>
+<script>
+const levels=[[2,100,0,0,0,0],[2,100,0,0,0,0],[6,75,25,0,0,0],[10,55,30,15,0,0],[20,45,33,20,2,0],[36,30,40,25,5,0],[60,16,30,43,10,1],[68,15,20,32,30,3],[68,10,17,25,33,15],[null,5,10,20,40,25],[null,1,2,12,50,35]];
+
+const $=id=>document.getElementById(id);
+const {units,components,items,artifacts,comps}=tftData;
+const names=['Champions','Items','Artifacts','Comps','Levels','Positioning'];
+const hints=['Search champion, spell, trait or role','Search item, effect or component','Search artifact or effect','Search a comp or its champions'];
+const menus=[['All costs','Unlocks only','1 gold','2 gold','3 gold','4 gold','5 gold','7 gold'],['All recipes','Standard','Emblems','Tactician'],[],['Best average','Highest win rate','Highest top four','Most played'],[],[]];
+const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,'');
+const match=(v,q)=>q.trim().split(/\s+/).every(w=>norm(Object.values(v).join(' ')).includes(norm(w)));
+const pct=n=>n+'%';
+const badge=t=>'<span class="badge">'+t+'</span>';
+const tag=t=>'<span class="tag">'+t+'</span>';
+const card=(name,stat,body)=>'<article><div class="row split"><h2>'+name+'</h2>'+stat+'</div>'+body+'</article>';
+const selectOpts=a=>a.map(s=>'<option>'+s+'</option>').join('');
+let view=0,picked=[];
+function showTab(i){
+ view=i;
+ $('nav').innerHTML=names.map((s,j)=>'<button aria-pressed="'+(i===j)+'" data-tab="'+j+'">'+s+'</button>').join('');
+ $('box').hidden=i>=4;
+ $('q').placeholder=hints[i]||'';
+ $('q').value='';
+ $('sort').innerHTML=selectOpts(menus[i]);
+ $('sort').hidden=!menus[i].length;
+ $('controls').innerHTML='';
+ if(i===1) recipeControls();
+ if(i===4) levelControls();
+ if(i===5) positionControls();
+ draw();
+}
+function recipeControls(){
+ const selected=components.filter(c=>picked.includes(c.name));
+ $('controls').innerHTML='<p>Choose one component to see options. Add another for the exact recipe. Select the same component twice for doubles.</p><br><div class="row">'+components.map(c=>'<button data-piece="'+c.name+'" aria-pressed="'+picked.includes(c.name)+'">'+c.name+'</button>').join('')+'<button data-piece="">Reset</button></div><p><b>'+picked.join(' + ')+'</b></p>'+selected.map(c=>'<p><strong>'+c.name+'</strong> · '+c.effect+'</p>').join('')+(picked.length?'':'<details><summary>All component stats</summary>'+components.map(c=>'<p><b>'+c.name+'</b> · '+c.effect+'</p>').join('')+'</details>');
+}
+function canMake(recipe,chosen){
+ const rest=recipe.slice();
+ for(const c of chosen){
+  const i=rest.indexOf(c);
+  if(i<0)return false;
+  rest.splice(i,1);
+ }
+ return true;
+}
+function unitCard(u){
+ return card(u.name,badge(u.cost+'g'),'<p class="sub">'+u.traits+' · '+u.role+'</p><p><strong>'+u.spell+'</strong> &nbsp;'+tag(u.meter)+'</p><p>'+u.effect+'</p><p class="accent">'+u.play+'</p>'+(u.unlock?'<p><b>Unlock</b> · '+u.unlock+'</p>':''));
+}
+function itemCard(x){
+ return card(x.name,x.recipe?badge(x.recipe.join(' + ')):'','<p>'+x.effect+'</p>'+(x.radiant?'<details><summary>Radiant</summary><p>'+x.radiant+'</p></details>':''));
+}
+function compCard(c){
+ return card(c.name,badge(c.plan),'<p class="row"><strong>'+c.avg.toFixed(2)+' avg</strong>'+tag(c.first+'% win')+tag(c.top4+'% top 4')+tag(c.play+' play rate')+'</p><p>'+c.units.join(' · ')+'</p>');
+}
+function budget({lv,xp,gold,reserve,floor,hp,loss,free}){
+ const required=levels[lv-1][0];
+ const cost=required==null?null:Math.ceil(Math.max(0,required-xp)/4)*4;
+ const left=gold-(cost||0);
+ return {cost,left,now:Math.max(0,Math.floor((gold-reserve-floor)/2))+free,after:Math.max(0,Math.floor((left-reserve-floor)/2))+free,losses:Math.floor((hp-1)/loss),interest:Math.min(5,Math.floor(gold/10))};
+}
+const fields=[['lv','Level',8,1,10],['xp','Current XP',22,0,67],['gold','Gold',74],['reserve','Unit budget',12],['floor','Gold floor',0],['free','Free rolls',0],['hp','HP',89,1],['loss','Loss size',11,1]];
+function levelControls(){
+ $('controls').innerHTML='<div class="row">'+fields.map(([key,title,value,min=0,max=999])=>'<label>'+title+'<input type="number" min="'+min+'" max="'+max+'" step="1" id="'+key+'" value="'+value+'"></label>').join('')+'</div>';
+}
+function levelView(){
+ const data=Object.fromEntries(fields.map(([k])=>[k,Number($(k).value)]));
+ if(fields.some(([k])=>!$(k).value||!$(k).validity.valid))return '<p>Enter whole numbers within the displayed limits.</p>';
+ const {lv,xp,free,floor,reserve}=data;
+ const req=levels[lv-1][0];
+ if(req!=null&&xp>=req)return '<p>Update your level or enter less than '+req+' XP.</p>';
+ const b=budget(data);
+ const chart=levels.map(([x,...odds],i)=>'<tr class="'+(i+1===lv?'hot':'')+'">'+[i+1,x??'—',...odds.map(pct)].map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('');
+ const title=b.cost==null?'Standard level cap':b.cost+'g to level '+(lv+1);
+ const after=b.cost==null?'':b.left<0?'Short by '+(-b.left)+'g.':b.left+'g left. '+(b.left<reserve+floor?'Below your combined budget and floor by '+(reserve+floor-b.left)+'g.':b.after+' refreshes after leveling.');
+ return card(title,badge('4g per 4 XP'),'<p>'+after+'</p><p>'+b.now+' refreshes if you stay. Counts '+free+' free. Reserves apply to paid refreshes.</p>')+
+ card('Survive '+b.losses+' similar losses',badge('+'+b.interest+'g interest'),'<p>At '+data.loss+' damage per loss, the next '+(b.losses+1)+' losses would be lethal. Check the strongest opponent too.</p>')+
+ '<article class="wide"><h2>Shop odds per slot</h2><div class="over"><table><thead><tr><th>Level</th><th>XP to next</th><th>1g</th><th>2g</th><th>3g</th><th>4g</th><th>Legendary</th></tr></thead><tbody>'+chart+'</tbody></table></div><p class="sub">Pool per champion · 30 / 25 / 18 / 10 / 9. Check unlocks and competing copies. Level 11 requires a special effect.</p></article>';
+}
+let roundChoice=0;
+const layouts=[
+ ['6-3','Lost 14 HP','Vi Ekko Gragas . . K’Sante Kennen','Eve Qiyana . . . Graves .','Aurora . . . . . .','Vi 1 occupied the outside hex. Eve moved toward the center. Vayne survived.'],
+ ['6-5 and 6-6','Dealt 19, then 17','Open Ekko Gragas Vi . K’Sante Kennen','Eve Qiyana . . . Graves .','Aurora . . . . . .','Vi 2 moved beside Gragas with Thief’s Gloves. Eve had a clear route up the left.'],
+ ['7-1','Dealt 23 · First place','Open Ekko Gragas Vi Yorick K’Sante Kennen','Eve Qiyana . . . Graves .','. . . Aurora . . .','Yorick gave four Juggernauts. Aurora started back center with Morello and Shojin.'],
+ ['5-6 · Malzahar','Observed · 2 HP','. Leona . Amumu . Braum Ekko','. . . . . . .','Lux . . Alune . Neeko Malzahar','Malzahar has both the Manager spotlight and the gold hex. Neeko starts beside him.'],
+ ['Spread the back row','Suggested vs. splash','. Leona . Amumu . Braum Ekko','. . . . . . .','Lux Neeko . Alune . . Malzahar','Move Neeko to the second hex from the left. Keep Alune in the middle. Keep the hexes next to Amumu empty.']
+];
+function positionControls(){
+ $('controls').innerHTML='<div class="row">'+['Qiyana · Level 9','Qiyana · Level 10','Malzahar · Level 8'].map((label,i)=>'<button data-round="'+i+'" aria-pressed="'+(roundChoice===i)+'">'+label+'</button>').join('')+'</div>';
+}
+function formation(index){
+ const [stage,result,front,second,back,note]=layouts[index];
+ const grid=[front,second,'. . . . . . .',back].map((row,r)=>{
+  const tiles=row.split(' ').map((name,col)=>{
+   const color=name==='.'?'':name==='Open'?'gap':['Eve','Qiyana','Malzahar'].includes(name)?'carry':['Vi','Yorick','Neeko'].includes(name)?'change':'unit';
+   const stars=name==='Yorick'||(name==='Vi'&&!index)?1:color==='carry'?3:2;
+   const label=name==='Eve'?'Evelynn':name;
+   return '<div class="hex '+color+(name.length>6?' long':'')+'" role="img" aria-label="Row '+(r+1)+', column '+(col+1)+', '+(name==='.'||name==='Open'?'empty':label+' '+stars+' star')+'">'+(name==='.'?'':name==='Open'?name:'<span>'+name+'</span><small>'+'★'.repeat(stars)+'</small>')+'</div>';
+  }).join('');
+  return '<div class="line">'+tiles+'</div>';
+ }).join('');
+ return '<article class="formation"><div class="row split"><h2>'+stage+'</h2>'+tag(result)+'</div><div class="board">'+grid+'</div><p>'+note+'</p></article>';
+}
+function positionView(){
+ if(roundChoice===2)return '<section class="boards">'+formation(3)+formation(4)+'</section>'+
+ card('Before rolling',badge('5-2 · 33 HP'),'<p>At 28g with a Braum pair, roll twice at most. Buy Braum and stop on the hit. That leaves at least 21g.</p><p>Save the larger roll until competing Malzahars return to the pool.</p>')+
+ card('Carry items',badge('5-6 · Five Prodigy'),'<p><strong>Malzahar</strong> · Jeweled Gauntlet, Giant Slayer, Striker’s Flail.</p><p><strong>Alune</strong> · Blue Buff, Red Buff, Archangel’s Staff.</p><p><strong>Lux</strong> · Recurve Bow.</p>')+
+ card('The last copy',badge('Game 5 · Fourth'),'<p>Sunfire Malzahar at carousel gave copy seven. Locking the shop at 1g saved copy eight. The duplicator gave nine.</p><p><a href="game-reviews.md">Read the roll and item checks</a></p>');
+ const board=roundChoice?formation(2):'<section class="boards">'+formation(0)+formation(1)+'</section>';
+ return board+'<article><h2>Qiyana and Evelynn</h2><p>Check the outer front hex first. If the tank blocks Evelynn’s route, move it inward and watch her first cast.</p><p>Keep Qiyana behind the tanks if she takes focus too early. Keep nearby allies touching for Group Hug II.</p><p class="sub">The opponent also changed positions. Vi upgraded and Thief’s Gloves rolled new items each fight.</p></article>'+
+ '<article><h2>Carry items</h2><p><strong>Qiyana</strong> · Edge of Night, Hand of Justice, Infinity Edge.</p><p><strong>Evelynn</strong> · Two Nashor’s Teeth and Giant Slayer.</p><p><a href="game-reviews.md">Read the item data and round notes</a></p></article>';
+}
+function draw(){
+ const q=$('q').value, i=$('sort').selectedIndex;
+ let rows=[],hint='',render=itemCard;
+ if(view===5){
+  $('count').textContent=roundChoice===2?'Game 5 · Your view, front row at the top. Green shows Neeko. Gold shows Malzahar.':'Game 4 · Your view, front row at the top. Eve is Evelynn. Stars show upgrades.';
+  $('list').innerHTML=positionView();
+  return;
+ }
+ if(view===4){
+  $('count').textContent='Uses current XP. Add guaranteed round and augment XP manually if planning ahead.';
+  $('list').innerHTML=levelView();
+  return;
+ }
+ if(view===0){
+  rows=units.filter(u=>i===0||(i===1?u.unlock:u.cost===parseInt(menus[0][i])));
+  render=unitCard;
+ }else if(view===1){
+  rows=items.filter(x=>canMake(x.recipe,picked)&&(i===0||i===1&&x.radiant||i===2&&/Emblem/i.test(x.name)||i===3&&/^Tactician/.test(x.name)));
+  if(picked.length===1)hint=' · Add a second component for one recipe';
+ }else if(view===2){
+  rows=artifacts;
+ }else{
+  rows=[...comps].sort([(a,b)=>a.avg-b.avg,(a,b)=>b.first-a.first,(a,b)=>b.top4-a.top4,(a,b)=>b.play-a.play][i]);
+  hint=' · LUM 19.2b · Lower average is better. First and top four do not determine top three. Sample sizes unavailable here.';
+  render=compCard;
+ }
+ rows=rows.filter(x=>match(x,q));
+ $('count').textContent=rows.length+' '+names[view].toLowerCase()+hint;
+ $('list').innerHTML=rows.map(render).join('')||'<p class="sub">No matches. Clear search or change filters.</p>';
+}
+$('nav').onclick=e=>{
+ if(e.target.dataset.tab===undefined)return;
+ const tab=Number(e.target.dataset.tab);
+ showTab(tab);
+ if(typeof location!=='undefined')location.hash=tab===5?positionHash():names[tab].toLowerCase();
+};
+$('controls').onclick=e=>{
+ if(e.target.dataset.round!==undefined){
+  roundChoice=Number(e.target.dataset.round);
+  if(typeof location!=='undefined')location.hash=positionHash();
+  positionControls();
+  draw();
+  return;
+ }
+ const s=e.target.dataset.piece;
+ if(s===undefined)return;
+ picked=!s?[]:picked.length===2?[s]:[...picked,s];
+ $('sort').selectedIndex=0;
+ $('q').value='';
+ recipeControls();
+ draw();
+};
+$('controls').oninput=draw;
+$('sort').onchange=draw;
+$('q').oninput=draw;
+function positionHash(){return ['positioning','qiyana','malzahar'][roundChoice]}
+function openSection(){
+ const hash=typeof location==='undefined'?'':location.hash.slice(1);
+ if(['positioning','qiyana','malzahar'].includes(hash)){
+  roundChoice=hash==='malzahar'?2:hash==='qiyana'?1:0;
+  showTab(5);
+  return;
+ }
+ showTab(Math.max(0,names.findIndex(s=>s.toLowerCase()===hash)));
+}
+if(typeof window!=='undefined')window.addEventListener('hashchange',()=>{if((view===5?positionHash():names[view].toLowerCase())!==location.hash.slice(1))openSection()});
+openSection();
+</script></body></html>

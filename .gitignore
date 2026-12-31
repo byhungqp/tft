@@ -1,0 +1,15 @@
+# Local agent settings and worktrees
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+
+# Local environment and dependencies
+.env
+.env.*
+!.env.example
+node_modules/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+desktop.ini

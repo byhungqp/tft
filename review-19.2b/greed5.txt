@@ -1,0 +1,59 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+9461 11 100 1||Nunu encounter. Last augment round will be prismatic.
+9496 12 100 1||Single reserve on left at round end.
+9515 13 100 2||Scouts two matching units on right of blue arena.
+9531 14 100 3 0/6 3 2|Ziggs Varus Katarina Lillia ?|Two Heartsteel. Left front and rear. Four reserves. Belt and Bow.
+9571 14 100 3 - - 3||Transition to augment. Three fielded with one front, two rear left. Seven reserves.
+9601 21 100 3||Silver offers Champion Delivery, middle itemless death effect and Future Focus. Later icon matches middle.
+9621 21 100 3 2/6 9 3|Illaoi Illaoi Taric Taric Katarina|One central and two rear left. Leaves two pairs offered. Two reserve units. Loose Belt, Tear and Bow.
+9671 22 95 3 4/6 16 3 L1|Elise Sett ? Taric Jax|Same three, no completed items visible. Taric upgrade highlighted.
+9721 22 90 3 4/6 11 - L2|_ _ _ Taric _|Four slots clear. Six reserves. Second loss costs five.
+9766 23 90 4 0/10 20 4 L2|_ Lillia Kayn Jax Katarina|Four in fight spread left center to right. Four reserves. Components loose.
+9811 24 84 4 - - - L3||Carousel. Moves down from ring. Pick partly covered.
+9851 25 84 4 - - - L3||Scouts four units bunched at upper right around a two-item holder.
+9896 26 79 4 4/10 39 4 L4|Varus Amumu Lillia Neeko Lux|All four bottom right. Coins arriving. Six reserves including pair. Tear, Bow, Belt and Rod in tray.
+9991 27 73 5 0/20 45 5 L5|_ Zoe Gragas Yunara Lillia|Two Heartsteel. Split for Krugs with lone unit left. Seven reserves, two pairs.
+10025 31 73 5 - 57 5 L5|Zoe Lillia Lillia _ _|Split one left and four right. Six reserves. Two Swords and two Rods among loose components.
+10070 31 73 5 2/20 55 5 L5|_ _ _ _ _|Reads prismatic encounter. Full bench, all shop slots clear. Fights 142/200 board.
+10105 32 62 5 4/20 71 5 L6|Ziggs Katarina Zoe Mel Lux|Three front left, two rear. Full bench. Large item tray. Gold augment icon.
+10125 32 62 6||Scouts four K/DA with four front and two ranged on right.
+10135 32 62 6 0/36 52 6 L6|_ Katarina _ _ _|Four front, two far right rear including dark cloaked unit. Full bench. Most components still loose.
+10190 33 51 6 6/36 64 6 L7|Taric Swain Elise Senna Jax|Lost another 11. Same formation, two Heartsteel. Full bench.
+10195 33 51 6 6/36 64 6 L7|Taric _ _ Senna Jax|Swain and Elise slots clear. Two reserves changed.
+10240 33 51 6 26/36 53 6 L7|Taric _ _ Senna _|Jax gone. XP up 20. Down to three reserves. Four Battle Mage.
+10265 34 42 6 - - - L8||Eight losses. Early access to carousel. Multiple Tears available.
+10305 35 42 7 - - - L8||Scouts level six with compact line on right. Now level seven.
+10355 35 42 7 0/60 54 - W1|_ _ _ _ _|First win. Mel and Swain in planner. Hovers Briar. Three Battle Mage.
+10405 36 42 7 2/60 70 7 W1|Renata_Glasc Briar Varus Yunara _|Loaded unit on left and three items right. Two reserves. Fighting toward left.
+10445 37 42 7 4/60 83 7 W2|Alistar Nasus Senna Renekton Amumu|Five in front, two rear right. Alistar upgrade highlighted. Two reserve units.
+10495 41 42 7 6/60 87 7 W2|Braum Annie _ _ _|One tank forward, six along rear. Reads seven rounds of Heartsteel or related unlock condition, display 7/7.
+10525 41 42 7 6/60 93 7 W2||Three Heartsteel. Same shop. Fights 54/60 opponent. Three reserves.
+10555 41 33 7 - - - L1||Lost nine. Scouts on blue board before prismatic.
+10580 42 33 7 56/60 54 7 L1|Briar Kai’Sa Ekko Kai’Sa _|Four XP short. Five bench pieces including matching cloaked units. Three-item Alistar in front. Prismatic icon visible.
+10605 42 33 8 0/68 3 8 L1|Xayah ? Ezreal Alistar Ezreal|Alistar upgrade highlighted. Two forward and rest mostly back. Several four-cost reserves. Inspects unlock tooltip.
+10640 42 33 8 0/68 12 - W1|Alistar Ezreal _ Ekko Renata_Glasc|Three reserves. Wins, damage lead 4764. Loaded carry on left.
+10685 43 33 8 2/68 5 8 W1|Neeko _ Elise ? Gnar|Reads Alistar, two stars and three items. Two reserves, three-item carry on right.
+10730 43 33 8 2/68 8 - W2||Second win confirmed. Same shop.
+10745 44 33 8 - - - W2||Approaches bottom Sword side of component carousel. Selection obscured.
+10770 45 33 8 4/68 12 8 W2|Kai’Sa Jinx Shyvana Katarina Aurora|Hovers Aurora spell. Alistar right of central trio. Loaded ranged unit on right. Two benched.
+10800 45 33 8 4/68 5 8 W2|Gragas Leona Braum Yunara Senna|Different shop. Three central frontline units. Cluster behind on right and two isolated left.
+10860 46 24 8 6/68 1 8 L1||Lost nine. Three-gold drag on bench. Alistar center-right. Rear right corner holds three items.
+10910 46 24 8||Scouts board with seven active trait and 222/250 counter.
+10950 47 24 8 8/68 13 8 W1|Ezreal Ezreal Yuumi Qiyana Gnar|Blue orb and gold. Inspects Mel panel. Three held on left.
+10995 51 24 8 10/68 3 8 W1|Jhin Neeko Garen _ Syndra|Empty bench. Three frontline center-right. Two three-item backliners left and center. Bard wide right.
+11050 52 24 8 12/68 11 8 W2|Ahri Lux Graves ? ?|Mirrors frontline to left. Back row largely unchanged. Bench empty.
+11100 52 24 8||Inspects enemy Renekton’s Radiant Hand of Justice. Three stars on panel.
+11145 53 24 8 14/68 19 8 W3|_ Shyvana Jhin Viego ?|Fights on pink arena. Backline reversed, Bard left. One bench unit.
+11190 53 24 8 14/68 20 - W4||Checks Mel panel. Same shop. Four straight wins.
+11210 54 24 8 - - - W4||Checks home board during carousel. Three tanks middle-right. Main damage center and right.
+11235 55 24 8 16/68 28 9 W4|Elise Galio Lucian Alistar Leona|Board reads 9/9 despite level eight. Disco icon. Five forward, Bard left. One reserve.
+11265 55 24 8 16/68 28 9 W4||Same shop. Fight vs 398/450. Alistar front left.
+11310 56 24 8 18/68 40 9 W5||Drag prompt for eight gold over center. Two loaded backliners left and middle, Mel on right.
+11355 56 24 8 18/68 40 9 W5|Kai’Sa Nasus Galio Samira Xayah|Rear damage grouped on left now. Fighting around center-right.
+11400 57 13 8 20/68 33 9 L1|Draven ? Gragas Ahri Amumu|Lost 11. Three across front. Disco ball center. Four reserves including Bard pair.
+11445 61 13 8 22/68 1 9 L1|Lillia Ezreal Garen Lux Yuumi|Two matching pink carries rear center and Mel right. Seven held including extra Alistar and matching purple units.
+11490 61 13 8 22/68 23 - W1||Victory. Planner contains Mel and Zed. Same shop. Gold rebounds to 23.
+11515 62 13 8 24/68 3 6 W1|Sett Lucian Renata_Glasc Zed Viego|Only six of nine remain, two up front. Two matching pink carries and a third copy on bench. Three reserves.
+11525 62 13 8 24/68 5 3 W1|Leona Gragas Zed Varus Braum|Three deployed. Two-star animation. One reserve. Timer at one second.
+11535 62 - 8||Grey elimination screen at negative 99.
+11570 62 -||Second confirmed. Three matching portraits in results row. Emerald II, +46 LP.

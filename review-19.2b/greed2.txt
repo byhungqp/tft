@@ -1,0 +1,58 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+2941 11 100 1||Yorick is the only unit in planner. Cursor near reset.
+2961 12 100 1||Reads Sona’s locked condition in the Collab planner. Counter 0/20.
+2971 12 100 1 - - 1||Single Heartsteel unit fighting left. Reads Ezreal panel. Three reserves.
+3006 13 100 2 0/2 - 2|_ Elise Neeko _ Varus|Two matching melee units forward left. Four bench pieces.
+3051 14 100 3 0/6 0 3|Sett Annie Zoe _ _|Two Bodyguard active. Five on bench including former pair. Tear visible and blue loot orb right.
+3076 21 100 3||Birthday Present and 끈질긴 연구 on right. Last card gives XP after player fights.
+3101 21 100 3 2/6 3 3|? Yunara Lillia Katarina Yunara|Right XP icon and caption confirm 끈질긴 연구. Two matching units back left, one central front. Five benched. Tear and Cloak.
+3141 22 94 4 1/10 - 2 L1|Sett Kennen Gragas Lucian Sett|Six HP down. Two left deployed at start. Caption discusses Shojin on Jax and playing AP.
+3181 22 94 4 1/10 10 - L1|_ _ _ _ Sett|Four shop slots cleared. Three reserves. Fights on right. Caption mentions Ahri and Yuumi.
+3216 23 89 4 6/10 20 4 L2|Zoe Taric Kai’Sa Kayn Yunara|Bench empty. Three rear left with one in front. Two Bodyguard. Keeps 20.
+3261 23 89 4||Scouts purple tracker at 13/15 and two Hyperpop in a different fight.
+3271 24 89 4 - - - W1||Carousel from bottom. Cloak and Belt nearest. No confirmed pick.
+3306 25 89 5 0/20 27 4 W1|Taric Swain Elise Swain Viego|New fifth slot open. Two reserves. B.F. Sword now visible.
+3356 25 89 5 0/20 - 5 W1|Taric _ _ _ Viego|Both Swain slots and Elise gone. Two Protector and two Bodyguard. Four reserves and combat concentrated right.
+3391 26 89 5 4/20 28 5 W2||Two-gold drag prompt at front right. One ranged unit alone left. Three on bench.
+3406 26 89 5 4/20 29 5 W2|Annie _ K’Sante Neeko Neeko|Fights MADLAX with itemized unit near center. Two reserves.
+3451 26 89 5 4/20 30 - W3|Annie _ K’Sante Neeko Neeko|Wins on left. Same shop. Reaches 30.
+3496 27 89 5 8/20 40 5 W3|Viego Braum Lux Elise _|Krugs end with three reserves, Sword and Belt in tray.
+3546 31 89 5 10/20 48 5 W3|Ekko _ _ Qiyana Briar|Fights from right at five. Two Bodyguard, two Battle Mage and two Protector.
+3591 32 79 6||Lost ten. Offers include healing after 12s, Glass Cannon II and New Era+. Final choice unclear.
+3606 32 79 6 3/36 57 6 L1|Zoe Senna _ Gragas Qiyana|Hovers Tear near rear right. Three central front and three rear right. Three reserves.
+3626 32 79 6 3/36 56 6 L1|_ Senna _ Gragas Qiyana|Fights on right. Fourth reserve, Zoe slot gone. Two items on rear-right unit.
+3666 33 68 6||Scouts level six on purple arena. Caption refers to Morello.
+3686 33 68 6 20/36 51 6 L2|_ _ _ Varus _|Approximate combat time. Reads K’Sante panel with Cloak and red item. Four reserves and right-side backline.
+3731 34 68 6 - - 6 W1||Home view during carousel. Three rear right. K’Sante central. Pair of pink units on bench. Pickup hidden.
+3771 35 68 7 0/60 50 7 W1|Sett _ _ Kai’Sa Draven|Four Bodyguards, three Swiftstriker. Four on back row starting near center. Three-item unit in right corner.
+3826 35 68 7 0/60 51 7 W1|Sett _ _ Kai’Sa Draven|Fights on opposite side. Hovers B.F. Sword. Three reserves.
+3856 36 58 7 5/60 56 7 L1|Camille Camille Karthus _ _|Ten HP down. Fights a 313/350 tracker. Five reserve units. Two on left rear.
+3901 37 50 7 10/60 61 7 L2|Gnar _ _ _ _|Four Bodyguards. Tank on far left. Four backliners left. Five reserves.
+3906 37 50 7 22/60 52 7 L2|Gnar _ _ _ _|XP rises 12, net gold down nine, one fewer bench unit. Wolves in combat.
+3926 41 50 7 24/60 - 7 L2|Amumu _ Renekton Qiyana Graves|Five on bench including Ahri. K’Sante forward left and four behind.
+3966 41 50 7 40/60 50 7 L2|Amumu _ Renekton Qiyana Graves|XP up 16. Three reserves including Ahri, fighting MADLAX. Itemized unit left.
+4001 42 39 8 1/68 26 7 L3|Yuumi Syndra Ashe Senna Nasus|Level eight after losing 11. Two blue orbs and six bench units with two Ahris. Seven fielded.
+4016 42 39 8 1/68 8 6 L3|Jhin Graves Ashe ? _|Down to six while activating three K/DA. Ahri left and Yuumi toward center. Five reserves.
+4031 42 39 8 1/68 6 8 L3|_ Yone Jax Kai’Sa Taric|Full eight. Five across front and three spaced rear. Ahri copy among three reserves. Multiple items loose in tray.
+4046 42 39 8 1/68 0 8 L3|_ Camille Swain Leona Varus|Item chest tooltip on Yuumi. Ahri carries three items on left. Swain shop highlights upgrade. No cash.
+4081 43 39 8 5/68 3 8 W1||First win after three losses. Ahri and Yuumi itemized. Eight-gold drag prompt over bench. Grid open.
+4116 43 39 8 5/68 1 8 W1|_ Galio Qiyana Ashe K’Sante|Fights with Ahri left. Opponent augment panel open. Three reserves.
+4156 44 39 8 - - - W2||Component carousel. Tear nearest in this view. Actual selection uncertain.
+4196 45 39 8 9/68 4 8 W2|Yuumi Taric Ekko ? _|Four K/DA now. Leona panel open. Five front. Two carriers moved right, lone ranged unit opposite.
+4236 45 39 8 9/68 4 8 W2||Still four gold during fight on right. Two reserves. Same shop.
+4276 46 31 8 14/68 1 8 L1|_ Ashe Bard Sona Yorick|Lost eight. Both carries now left, single right. Empty bench. One tank wide right.
+4316 47 31 8 18/68 0 8 W1|_ Ashe _ _ Yorick|Deployment limit message. Two benched. Backline pair on right again.
+4356 51 31 8 - - 8 W1||Armory offers Chain Vest, Tear, Gloves and Rod. Item choice unconfirmed.
+4396 51 31 8 20/68 10 8 W1|_ Graves Illaoi Lucian ?|Hovers Cloak on Leona. Itemized pair back left. Two reserves.
+4436 52 31 8 25/68 20 8 W2|Yone Malzahar Amumu Amumu Yorick|Five tanks aligned center, damage dealers back right with one isolated unit on left. Single reserve.
+4476 52 31 8 25/68 20 8 W2||Against MADLAX. Holds 20 and same shop. Ahri firing right.
+4506 53 31 8||Scouts five Hyperpop and tracker at 1281/1300. Cluster around central tank.
+4541 53 31 8 30/68 27 8 W3|Lux Bard Senna _ Neeko|Two reserves. Four K/DA. Rear units spread, Ahri right. Still eight at 27.
+4576 54 18 8 - - - L1||Completed-item carousel after losing 13. Greed approaches from lower right.
+4611 55 18 9||Scouts five Hyperpop at 1437/1600. Greed now level nine. Itemized Ahri silhouette left.
+4646 55 18 9 0/68 0 9 L1|Jhin Senna Amumu Renata_Glasc Sona|Fights the scouted opponent. Four K/DA, three Bodyguard. Two bench pieces and zero gold.
+4681 56 5 9 5/68 0 9 L2||Another 13 HP loss. One second left. Five-gold drag prompt, Ahri in far right corner, one bench piece.
+4716 57 5 9 9/68 6 9 W1|Yorick Kai’Sa ? Graves Bard|Survived. Carry pair right, Yuumi on bench at start of PvE.
+4751 57 5 9 9/68 13 9 W1||Same shop after loot, top damage 2810. Extra pieces on bench.
+4786 61 5 9 11/68 3 9 W1|Kai’Sa _ Yuumi Draven Viego|Fighting a level-nine board. Yuumi center rear, two loaded units on right. Bench empty.
+4821 61 - 9||Eliminated at negative 12 HP. Three opponents remain. Fourth place matches chapter description.

@@ -1,0 +1,54 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+5266 11 100 1||Opening encounter. Greed starts at bottom.
+5296 12 100 1 - - 1||One K/DA unit on left. Empty bench.
+5336 13 100 2 0/2 0 2|_ Neeko Jax _ ?|Two left. Two pairs in reserve. Reads shield tooltip.
+5376 14 100 3 0/6 0 3|_ Gnar ? Gnar _|One central front, two left rear. Eight reserves including pairs.
+5401 21 100 3 2/6 9 3|Varus Zoe Karthus Gragas Ashe|Bench cut to two. Items on left rear.
+5426 21 100 4 0/10 1 4|_ _ ? Lucian Varus|Two-star animation on left. Two in front and two left rear. Bench emptied.
+5471 21 100 4||Inspects another player’s augment offering a component anvil and gold.
+5521 22 100 4 2/10 0 4 W1|_ _ Lux _ _|Two Hyperpop. Counter 0/5. Two loaded rear units left. Four reserves.
+5536 22 100 4 2/10 1 - W2|_ _ Lux _ _|Fight won, clock approximate. Three survivors and unchanged bench.
+5606 23 100 4 - 10 - W3|Lucian Lux Yunara _ Ezreal|Counter 12/15, one reserve, three wins.
+5651 24 100 4 - - - W3||Waits bottom for component carousel. Several other players already picking.
+5696 25 100 5 0/20 12 5 W3|Kennen _ Neeko _ _|Three Hyperpop. Counter 24/50. Two rear left and one center, front right split. Three reserves.
+5746 25 100 5 0/20 13 - W4|Kennen _ Neeko _ _|Four wins. Three reserves rearranged.
+5796 26 100 5 2/20 20 - W5|_ _ Illaoi _ Lulu|45/50. Two Hyperpop now. Two reserves. Round ending.
+5841 27 100 5 - - - W5||Scouts three Ionic Spark with two ranged units far right at Krugs.
+5881 31 100 5 10/20 35 5 W5|_ _ _ _ _|Facing TUSK. Plays three rear left. Six reserves. Counter 57/100.
+5906 31 100 5||Fight ends with top damage over 3800. Four reserves left.
+5946 32 100 5 12/20 63 5 W6||Coin burst. Counter 69/100. Two-gold drag. Later panel shows 21 Gold augment.
+5966 32 100 7 0/60 25 7 W6|Qiyana _ Ashe Lux _|Jumps two levels. Three Beach Pop and four Protector. Reads Zac unlock at 3/5. Clusters on left around instruments.
+6021 33 100 7 2/60 37 7 W7||Fourth Beach Pop active. Four-gold drag, blue tank lifted from bench, instrument coverage left.
+6041 33 100 7 2/60 40 7 W7|Qiyana Syndra Swain Katarina _|Five Beach Pop active. Board teleports. Up to 40.
+6091 34 100 7 - - - W8||Component carousel. Still at full HP.
+6131 34 100 7||Scouts split enemy corners on orange arena.
+6186 35 100 7 4/60 51 7 W8|Galio _ Senna Karthus _|Three rear left including two item holders. Five Beach Pop. Pair held on far right.
+6231 36 91 7 6/60 52 7 L1|_ Syndra _ _ Galio|Lost nine. Instruments run diagonally from rear left to front right. Six benched.
+6271 36 91 7 6/60 50 7 W1|_ _ _ _ Galio|Syndra slot clears. Seven reserves. Win on enemy board.
+6301 37 91 7 8/60 60 7 W1||Mirrors instrument group toward right. Drags three-gold unit. Full seven.
+6326 41 91 7 10/60 75 7 W1|Draven Lillia Shyvana Karthus Lulu|New Cheat Code. Reads sequence for purchases, XP, sale and refresh. Seven reserves.
+6371 41 91 7 18/60 80 7 W1|Amumu Kayle Tristana Kai’Sa Jhin|XP up eight, new shop. Engages TUSK on right.
+6396 41 91 7 18/60 85 - W2|Amumu Kayle Tristana Kai’Sa Jhin|Wins. Bench reduced to four. Reaches 85.
+6416 42 91 7||Prismatic offers include middle Money Monsoon giving seven gold per round and right glove option.
+6436 42 91 8 0/68 54 8 W2|Lux Ahri _ Lux _|Middle income augment icon visible. Fills eight with five Beach Pop. Instruments and carries on right. Five reserves.
+6456 42 91 8 0/68 54 8 W2|Lux Ahri _ Lux _|Holds cash through combat start. Three damage units grouped right.
+6476 42 91 8 0/68 54 8 W2||Reads Mel in empty team planner during fight.
+6511 43 91 8 2/68 69 8 W3|Ekko ? Zoe _ _|Two Jazz now. Five units center-left and three on right. Six reserves.
+6546 43 91 8 2/68 62 8 W3|_ _ Zoe _ _|Nasus and K’Sante in planner. First two shop slots gone.
+6581 44 81 8 - - - L1||Ten lost. Waiting at bottom. Tear and Rod still visible.
+6616 45 81 8 12/68 72 8 L1|Renata_Glasc Galio Ahri Tristana _|Hovers remover over Taliyah in rear. Nearly full bench with matching tanks.
+6656 45 81 8 48/68 50 8 L1|_ _ Ahri _ _|Adds 36 XP while net gold falls 22. Five reserves. Fight in right corner.
+6701 46 70 8 66/68 50 8 L2|Karthus _ Zoe _ Briar|Two XP from nine. Pulls unit toward center-left, Bard wide left, carries right.
+6746 46 57 8 66/68 50 - L3|Karthus _ Zoe _ Briar|Lost 13. Same shop and 50 gold.
+6766 47 57 9 0/68 38 9 L3|Neeko Xayah Alistar Varus Olaf|Full bench. Nine on board. Instrument group back left. Four Beach Pop, two Jazz.
+6796 51 57 9 2/68 54 9 L3|Jhin _ Graves Taliyah Briar|Three Beach Pop. Full bench. Gold animation and separated right flank.
+6811 51 57 9 2/68 32 9 L3|Swain Ahri Ashe Viego Yuumi|New shop. Still nine. Left damage group intact.
+6831 51 57 9 2/68 31 9 L3|_ Ahri Ashe Viego Yuumi|Swain slot gone. Two R&B active, Mel’s trait icon. Several items on center front.
+6856 51 42 9 - 35 - L4||Lost 15. Reads Beach Pop tooltip after fight.
+6881 52 42 9 5/68 25 9 L4|Zoe Draven _ Zed Shyvana|Left corner cluster, center tank, eight reserves. Traits changing.
+6916 52 42 9 5/68 40 9 L4|Zoe Draven _ Zed Shyvana|Four reserves. Two Heartsteel, two Manager, two Bodyguard and two Protector. Fight centered.
+6961 53 25 9 7/68 3 9 L5|Olaf Swain _ ? Renata_Glasc|Down 17 HP. Three Heartsteel and several unique traits. Hovers Crownguard at combat start.
+6996 53 11 9 7/68 21 - L6||Sixth loss. Two reserves. Opens Cheat Code, 21 Gold and Money Monsoon panel.
+7026 54 11 9 - - 9 L6||Checks own board. Four across front, loaded tank center. Carry far right with one instrument and isolated unit beside it.
+7061 55 11 9 17/68 3 9 L6|Nasus Jhin Kayn Swain Jhin|Hovers Warmog’s Armor. Two Jhins unaffordable. Three reserves.
+7086 55 11 9 - 0 - L6|Garen _ Ezreal Shyvana Nasus|Combat upper left, shop changed again. Fifth per chapter. Next screen cuts to loading.

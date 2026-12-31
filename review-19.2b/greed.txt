@@ -1,0 +1,113 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+169 11 100 1| |Planner starts on Kennen, K’Sante, Jax, Lillia, Seraphine, Nasus and Leona. Seraphine has a lock. These are planned units only.
+179 11 100 1||Opens Collab in the planner and hovers Gnar. Caption mentions Nasus, Camille, Shyvana and Yuumi.
+194 12 100 1 - - 1||One Heartsteel unit left, white loot orb visible. 
+209 12 100 1||Rod and consumable in item tray. Drags a unit to the far-left bench.
+219 13 100 2 0/2 - 1|Gnar Zoe Ziggs Yunara Neeko|One of two slots occupied, first bench slot occupied.
+224 13 100 2||Scouts Javacity Coffee with Pentakill units.
+239 13 100 2 0/2 0 2||Zoe and Ziggs fighting from the left with two Arcanists active. Three visible bench units and a 2-gold drag prompt.
+249 14 100 3 0/6 - 2||Places another Ziggs near the pair on the left. Second Zoe on bench. Tear and Rod visible.
+264 14 100 3||Scouts a second, purple arena with two Classical active.
+279 14 100 3 0/6 - 3||Zoe and two Ziggs fight in the back-left. Damage 430, 426 and 167. Bow now visible with Tear and Rod.
+289 14 100 3 0/6|_ _ Katarina Kayn _|Three slots taken, several units held. Caption mentions a Ziggs pair and Guinsoo’s.
+299 21 100 3||Silver augment menu. Left is a random two-star two-cost and 1g, middle gives five refreshes and one more after rounds without shop purchases, right is 10 XP.
+309 21 100 3||Right offer now gives a Tear with more after mana use. Middle and left unchanged in this frame.
+319 21 100 3 2/6 0 3 - 4|_ Lillia Kennen Kennen Neeko|Bench full. Zoe carries Tear and Guinsoo’s. Four free refreshes remain, supporting the middle choice.
+339 21 100 3 2/6 - 3 - 1|Yunara Camille Taric Lillia _|New formation. Olaf forward, Gnar and Seraphine back left. Ziggs benched, Tear and Guinsoo’s on item tray. Free counter fell from four to one.
+399 22 96 3 4/6 - 3 L1 1|Varus Neeko Lillia Jax Lillia|Gnar has Guinsoo’s, Tear remains loose. Two matching frontliners on bench. No level push.
+429 22 96 3 4/6 10 3 L1 1|Varus Neeko Lillia Jax Lillia|Same shop in combat. Holds exactly 10 gold with Jax in slot four.
+464 23 92 4 0/10 - 4 L2 2|Gragas Elise Malzahar Gnar Draven|Adds a second Juggernaut to the frontline. Two front, two back left. Duplicate still benched.
+474 23 92 4 0/10 - 4 L2||Gnar placement highlighted on the left. A drag alone does not establish a sale.
+509 23 88 4 0/10 - 4 L3 2|Gragas Elise Malzahar Gnar Draven|Loses to sansuyu. Damage panel 1199, 811, 258, 227. One unit remains on the bench.
+529 24 88 4 - - 4 L3||Camera stays on home board at carousel. Left backline with two central frontliners. Carousel pick unseen.
+554 24 88 4 - - 4 L3||Same four visible. Tear on item tray. No on-screen selection confirmed.
+574 25 88 4||Scouts a level-five opponent showing three Ionic Spark, two Swiftstrikers, two Arcanists and two Juggernauts.
+604 25 88 4 2/10 28 4 L3 3|Ziggs Kayn Lillia Renekton Varus|Fighting on the right. Gnar and Seraphine now back right. Bow and Tear visible in inventory. Three bench units.
+634 26 88 4 4/10 - 4 W1 4||The loss streak broke. Two Juggernauts, rear pair right. Eight bench slots occupied. Refresh in progress.
+654 26 88 4 4/10 28 4 W1 3|Zoe Varus _ _ Gnar|Changes to three Pentakill with two units still in front. Two middle-right shop slots empty. A coin appears.
+699 27 83 4 6/10 38 4 L1 3|Camille Yunara Briar Sett Renata|Four units right into Krugs, eight held on bench including a pair. Three Pentakill active. No XP push yet.
+759 31 83 5 2/20 - 5 L1 4|Kayn Varus Katarina Gragas Kennen|Level 5. Adds a third frontline unit and activates two Juggernauts while keeping three Pentakill. Loot orbs and a Belt visible.
+799 31 83 5 2/20 46 5 L1 4|Kayn Varus Katarina Gragas Kennen|Full bench. Gnar with two items and Seraphine fight from back left.
+824 31 83 5 2/20 52 5 W1 4|Kayn Varus Katarina Gragas Kennen|Two bench slots clear. Bank crosses 50 after win. Top damage 3426.
+834 32 83 5||Visible augment offers include healing on enemy death, 10g of same-trait units and Tear followed by Rod. Final card unconfirmed.
+844 32 83 5 4/20 - 5 W1 5|Lucian Ziggs K’Sante Ezreal Olaf|Orb on board. A spare Olaf on bench with another offered in slot five. Five refreshes stored.
+854 32 83 6 0/36 - 5 W1 5|Lucian Ziggs K’Sante Ezreal _|Level up, fifth shop slot gone. Olaf upgrade animation and 5/6 fielded. Both carries now right.
+864 32 83 6 0/36 45 6 W1 5|Lucian Ziggs K’Sante Ezreal _|Adds sixth unit between rear pair. Three front and three back right. Belt and defensive item on upgraded Olaf. Two Trickshot active.
+904 32 83 6 0/36 48 6 W2 5|Lucian Ziggs K’Sante Ezreal _|Two wins shown. Four bench units remain, including a pair. Same shop.
+974 33 83 6 - - 6 W2||Fights from the left. Opens Renata’s unit information during combat against four Frontman. Two copies of the same frontliner on bench.
+1009 34 83 6 - - 6 W3||Board on left. Olaf one row ahead of two other units. Three rear units. Caption favors Vayne and Graves.
+1029 34 83 6 - - 6 W3||Home board visible again as carousel ends. Actual pick unseen.
+1059 35 83 7 0/60 - 7 W3 6|Illaoi Ezreal Qiyana Amumu Ekko|Pushes 7. Four Juggernauts, two Trickshot and two Arcanists active. Four front, three rear. Seraphine on bench. Caption discusses simultaneous unlocks.
+1084 35 83 7 0/60 41 7 W3 6|Illaoi Ezreal Qiyana Amumu Ekko|Fights Javacity Coffee. Gnar still itemized, six free rolls in reserve.
+1129 36 75 7 2/60 42 7 L1 7|Illaoi Draven Leona _ _|Vayne appears on bench and Zac in front. Three Beach Pop active. Beach hexes visible. Last two shop slots empty.
+1154 36 75 7 2/60 49 7 L1 7|Illaoi Draven Leona _ _|Vayne now left with items, Gnar adjacent. Three Pentakill restored. Zac has tank item. Only Seraphine benched.
+1189 36 75 7 2/60 49 7 L1 7|Illaoi Draven Leona _ _|Vayne fighting on the right against sansuyu. Shop and bank unchanged.
+1214 37 68 7||Scouts a four Classical board at Wolves.
+1229 37 68 7 4/60 62 7 L2 7|Kai’Sa Malzahar Senna Renata Ekko|Planner now shows Gnar, Olaf, Taric, Vayne, Zac, Graves, Yorick, Twisted Fate and locked Pyke. Hovers Aphelios condition.
+1234 37 68 7 4/60 71 7 L2 7|Kai’Sa Malzahar Senna Renata Ekko|Board returns after planner closes. Empty bench, Vayne right. Bank at 71.
+1239 41 68 7 6/60 82 7 L2 -|Senna Braum Taric Bard Ashe|29 seconds remain. The bench is empty. Two units are in the rear right corner.
+1244 41 68 7 6/60 85 6 L2 -|Senna Braum Taric Bard Ashe|One unit is gone, the bench is empty and the shop still shows the same five units. The Pyke tracker reads 85/85 and 7/7. The Korean caption mentions selling Viego for one round. The missing unit and +3 gold support that reading. The click is between frames.
+1249 41 68 7 6/60 - 6 L2 -||Placement grid is open. Zac now shows two item icons and a unit is being dragged away from the front. A drag alone cannot confirm a sale.
+1254 41 68 7 6/60 - 6 L2 -||Zac is alone in the front. The backline pair has changed sides.
+1264 41 68 7 - - - L2 -||The camera shows a pink arena with five Heartsteel. Scouting. Targeting this particular opponent is unconfirmed.
+1269 41 68 7 6/60 85 6 L2 -||Back on his own board, both rear units are back right. Giant’s Belt is hovered.
+1274 41 68 7 6/60 85 6 L2 -||Combat is underway at level 7 with six allied health bars visible.
+1314 41 68 7 6/60 - - L2 -||Two allies remain. The damage panel has six entries, led by 10,003 damage. Won the round. HP is still 68 at the next stage.
+1319 42 68 7 - - - W1 -||First three visible augment offers are 사이버네틱 통신, 부스터 팩++ and 높은 곳을 향해. The later augment panel identifies the pick.
+1324 42 68 7 8/60 - 6 W1 -|Braum K’Sante Kai’Sa Unclear _|Five seconds later the augment menu is closed. A unit is on the bench and the fifth shop slot is empty.
+1329 42 68 8 0/68 46 7 W1 8||Level 8. Zac is alone in the first two rows. The Vladimir tracker shows 1/1 and 8/8. Level increased from 7 to 8 after the 85-gold round.
+1334 42 68 8 0/68 - 7 W1 7|_ Galio Unclear Ashe Swain|New shop. First slot empty, seven free refreshes displayed. A second frontliner has joined Zac.
+1339 42 68 8 0/68 - 8 W1 4||Board full. Four free refreshes showing. Two units visible on the bench.
+1349 42 68 8 0/68 15 8 W1 0||Refresh now costs 2 gold. Three bench slots are occupied.
+1359 42 68 8 0/68 - 8 W1 0||The positioning grid appears again. A winged unit is being moved toward the left.
+1369 42 68 8 0/68 6 8 W1 0||Zac is back in front alone. The winged unit is now on the right. Two allies are behind it. The bank is 40 gold lower than at 22:09. The exact purchases are not all visible.
+1399 42 68 8 0/68 7 - W2||Opens augment list. Third is 높은 곳을 향해, the rightmost offer at 21:59. First is 찾는 자에게 복을. The middle name needs a clearer read.
+1429 43 68 8 2/68 - 8 W2|Ezreal Braum Karthus _ _|Zac central, Vayne rear right, Gnar adjacent, winged unit right. Three bench units.
+1454 43 68 8 2/68 15 8 W2|Ezreal Braum Karthus _ _|Vayne fighting from left against sansuyu. Two occupied bench positions. Korean caption favors upgrading Darkin over Pyke.
+1489 44 56 8||A 12 HP loss precedes the component carousel. No pick established in this frame.
+1524 44 56 8||Scouts a seven Pentakill board during the carousel.
+1549 45 56 8 4/68 21 8 L1|Senna Garen Camille Lux Senna|Zac up front, Vayne slightly right of center, Gnar far right. Winged unit now on the left. Three bench slots filled.
+1589 45 56 8 4/68 - 8 L1|Senna Garen Camille Lux Senna|Gnar fighting from left, Vayne at center-right. Shop remains unbought at this check.
+1614 46 56 8||Scouts seven Pentakill again. 25 seconds left in planning.
+1644 46 56 8 6/68 - 8 W1 1|Draven Aurora Amumu Briar Aurora|Left-side Beach Pop group with tank and Vayne. Separate pieces on right. Caption discusses separating the opposing frontline.
+1679 46 56 8||Checks a six Frontman fight while the round resolves.
+1714 47 56 8 8/68 - 8 W2 2|Yone Shyvana Briar Syndra Malzahar|Same split into PvE. Zac left. Two banked refreshes.
+1749 51 56 8||Scouts a four Classical board. Opponent backline spread across far corners.
+1784 51 56 8 18/68 - 8 W2 3|Braum Jhin Galio Ziggs Braum|Fights with Vayne left and two benched units. Three free rerolls saved, XP has advanced by 10 since 4-7.
+1814 52 56 8 20/68 63 8 W3 3|Vi K’Sante Leona Yunara Yuumi|Hovers XP. Tooltip shows 48 to level 9. Compare 63 minus 48 with the cost of filling the new slot.
+1824 52 56 9 0/68 - 8 W3 3|Zac Olaf Xayah Yorick Kai’Sa|Level 9 with 8/9 units, three free rolls showing. Caption suggests using free refreshes. Holds a Yorick and Zac shop.
+1849 52 56 9 0/68 - 9 W3 3|_ Olaf Xayah _ _|Zac, Yorick and Kai’Sa slots empty. Zac on bench. Extra ranged unit isolated in rear right.
+1879 52 56 9 0/68 - 9 W4 3|_ Olaf Xayah _ _|Wins against Javacity Coffee. Three units held, including Zac. Vayne is on the far left.
+1904 53 56 9 2/68 - 9 W4 0|_ Nidalee Kai’Sa Yone Yuumi|Nine fielded. Two bench units, no free refreshes. Caption asks for Twisted Fate.
+1944 53 56 9 2/68 - 9 W4 0|_ Nidalee Kai’Sa Yone Yuumi|Vayne now middle, single units on both sides of the rear row. Frontline concentrated right.
+1974 53 56 9||Checks another lobby fight with a large Renekton and six Frontman.
+2004 54 56 9||Completed-item carousel. Caption weighs physical and magic damage. Pickup not clear.
+2039 55 56 9||Scouts sansuyu’s six Frontman board, eight seconds left.
+2069 55 56 9 4/68 2 9 W6 0|Annie Illaoi _ Ziggs Braum|Victory. Top damage 9677 and 7059. Only one bench unit and two gold.
+2094 55 56 9||Inspects another player’s Jhin panel after his own fight ends.
+2124 56 56 9 6/68 0 9 W6||Zac highlighted for repositioning on left. Twisted Fate active. Gnar alone in rear right. Two bench units.
+2154 56 56 9 6/68 4 9 W6 0|Zeri Aurora Yone Xayah Locke|Now 4 gold, third bench unit on far right. Vayne near center during combat.
+2184 57 56 9||Scouts the six Frontman opponent ahead of PvE.
+2194 57 56 9 8/68 13 9 W7 0|Yone Mel Seraphine Lillia Locke|Approximate time. Twisted Fate panel open. Beach hexes clustered left. Zac separately on right. Three on bench.
+2227 61 56 9 10/68 30 9 W7 0|Malzahar Draven Garen _ Aurora|Holds two extra Yoricks. Zac and Vayne left, Yorick and winged unit far right.
+2247 61 56 9 10/68 1 9 W7 0|Senna Lucian Yone Samira Lux|Bank drops by 29 net in 20 seconds. Five bench slots occupied. Item cursor on Yorick. Exact buys between views unknown.
+2287 61 56 9 10/68 10 9 W8 0|Senna Lucian Yone Samira Lux|Eighth win. Returns to 10 gold and four bench units.
+2307 61 56 9 10/68 - 9 W8||Opens two-star Yorick’s ability tooltip. Caption considers Yorick 3.
+2337 62 56 9 12/68 - 9 W8 0|Twisted_Fate Swain Kai’Sa Braum Galio|Seven on left, two to right before last-second swaps. Two spare Yoricks, two matching purple units and Zac held.
+2372 62 56 9 12/68 2 9 W8 0|Twisted_Fate Swain Kai’Sa Braum Galio|Fights sansuyu. Vayne now rear right, main scrum left. Holds both Yoricks.
+2407 63 43 9 14/68 - 9 L1 0|Locke Locke Locke Xayah Renata|Triple Locke shop. Extra Yoricks and two Zacs on bench. Vayne starts left, winged unit right.
+2437 63 43 9 14/68 - 9 L1 0|Locke Locke Locke Xayah Renata|During combat opens Zac panel. Two of each still benched. Vayne center.
+2472 64 28 9||Two players remaining. Losses of 13 and 15 have cut Greed from 56 to 28. Carousel opens.
+2482 64 28 9||Caption calls for a tank item. Greed at lower edge. Specific acquired item uncertain.
+2497 65 28 9 16/68 - 9 L2 0|Leona K’Sante Viego Shyvana Kai’Sa|Still holding two Yoricks and two Zacs. Vayne left. Zac and winged unit in front right.
+2517 65 28 9 16/68 1 9 L2 0|Leona K’Sante Viego Shyvana Kai’Sa|Fights sansuyu with one gold. Beach hexes now on right. Previous damage comparison open.
+2542 65 28 9 16/68 5 9 L2 0|Leona K’Sante Viego Shyvana Kai’Sa|Same shop, bank up four. Vayne firing from lower center. Both sets of copies held.
+2567 66 12 9 18/68 5 9 L3 0|Briar Ahri _ Senna Garen|Three Yorick bodies and two Zacs benched. Hovers Magnetic Remover on Yorick. Vayne and Beach hexes on right.
+2572 66 12 9 18/68 - 9 L3||Defensive items appear in inventory. Yorick highlighted. Caption considers Warmog’s.
+2577 66 12 9 18/68 5 9 L3||Champion Duplicator over Yorick. Three copies still visible on left bench, two Zacs still right.
+2582 66 12 9 18/68 5 9 L3||Yorick now has gold star marker. All three benched Yorick bodies gone. Two spare Zacs remain. Beach hexes and Vayne switch left.
+2587 66 12 9 18/68 5 9 L3||One second left. Moves upgraded Yorick toward front center-right. Drag shows 35g sell value. He remains on board.
+2592 66 12 9 18/68 5 9 L3|Briar Ahri _ Senna Garen|Combat setup. Yorick forward alone, Zac and Vayne left. Gnar and a blue unit on far right.
+2622 66 12 9 18/68 - 9||Multiple allies still fighting. Vayne in the left corner, Yorick and Zac at the opponent’s frontline.
+2647 66 12 9||First-place banner.
+2672 66 - -||Results panel puts Greed above sansuyu. Yorick has three stars. Two units hidden in the +2 stack.

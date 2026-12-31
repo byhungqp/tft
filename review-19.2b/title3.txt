@@ -1,0 +1,53 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+6537 11 100 1||New lobby after aborted start at 1:44:27. Planner open. RRQ YBY1 in lobby.
+6567 12 100 1 - - 1||Solo unit left. Blue orb. Top damage 643.
+6577 12 100 1||Rod in tray. Two reserves separated across bench.
+6607 13 100 2 0/2 0 2|_ ? ? Kennen _|Two shooters rear left. Two pairs among five reserves. Rod and Tear.
+6647 14 100 3 0/6 10 -|_ _ _ _ ?|Coins dropping. Empty bench. Rod and Tear remain loose.
+6677 21 100 3||Augment screen in transition. Names obscured.
+6687 21 100 3||Scouts Kawaii Tsukiko. Three enemy units on right.
+6697 21 100 3 2/6 14 1|? ? ? ? ?|Only one of three deployed on return. Empty bench before rebuilding.
+6717 21 100 3 2/6 10 3|Elise _ Lillia _ _|Two front and rear left carry with two items. One reserve.
+6767 22 100 3 - - - W1||Scouts RRQ YBY1 on pink arena, two units at left and five reserves.
+6787 22 100 3 4/6 10 3 W1|_ _ _ _ _|Front duo and loaded shooter shift right. Seven reserves, shop cleared.
+6827 23 94 4 0/10 13 4 L1|Taric Lux _ _ Syndra|Loses six. One front and three rear right. Six reserves.
+6877 23 94 4 0/10 20 - W1||Rear group now left. One reserve. Same shop. Wins over T1.
+6917 24 94 4 - - 4 W1||Views home board. Lone front, three left, one reserve.
+6957 25 94 4 - - - W1||Scouts pink arena. Four in row, full enemy bench.
+6967 25 94 4 2/10 29 4 W1|? Katarina Lillia _ Sett|Three shooters right, one front. One reserve. Fighting Kawaii Tsukiko.
+7007 26 94 4 4/10 37 4 W2||Board still four. Drag near bench, two units held. Backline right.
+7057 26 94 5 2/20 29 5 W2|_ ? Neeko Nasus Lux|Levels to five, one reserve. Extra front unit in fight. Three rear right.
+7107 27 94 5 4/20 35 5 W3|Neeko ? Lucian Sett _|Two front, three rear right. Three reserves. Three consecutive wins.
+7137 31 94 5 6/20 38 5 W3|_ Taric _ Qiyana Lux|Reads Rock emblem. Seven reserves with matching pair. Items spread across rear.
+7187 31 94 5 6/20 43 5 W3||Three bench pieces left. Fighting into right corner. Same shop.
+7227 32 83 6 - 40 6 L1||Down 11. Opens empty planner on Sett. Second augment icon visible.
+7267 32 83 6 - 40 6 L1|? Gnar ? Draven Lux|Large winged figure up front. Three shooters back left. Four reserves.
+7317 33 73 6 2/36 50 6 L2|_ Zoe Nasus Lillia Katarina|Three rear left, winged ally forward center. Two matching reserves and another right.
+7367 33 62 6 - - - L3||Lost 11. Scouts YBY1’s pink arena with opponents tangled in center.
+7387 34 62 6 - - - L3||Component carousel. Title at bottom approaching from the right. Pickup not clear.
+7407 34 62 6 - - - L3||Scouts Kawaii Tsukiko. Two units forward, three behind.
+7417 35 62 6 12/36 50 6 L3|_ ? Kayn Ezreal Lillia|Opening board. Three rear left. Two extra bench pieces including Galio. XP cost to seven still 24.
+7477 35 62 7 0/60 30 - W1||Leveled during planning. Breaks three losses. Top damage 4155 and 4136. One reserve.
+7537 36 62 7 2/60 38 7 W1|_ Gragas Qiyana _ _|Four Rock. Backline split between far left, center and far right. Three reserves.
+7587 37 62 7 - - - W2||Scouts five Beach Pop with instruments tilted right at Wolves.
+7637 41 62 7 6/60 59 7 W2|_ Malzahar Katarina _ ?|Reads Bow on Kayn. Several units on front row with winged ally centered. Damage pair left.
+7677 42 62 7 - - - W3||Silver options include random gold, random champion upgrade and 12 XP on right.
+7697 42 62 8 0/68 6 7 W3|Ziggs _ Galio _ ?|Income panel open. Seven of eight. XP icon now present, bench nearly full.
+7717 42 62 8 0/68 0 8 W3|Nasus ? Galio _ _|Full board. Galio enters left. Three reserves. Main carry rear left.
+7747 42 62 8 0/68 0 8 W3||Changed traits include four Rock, four Jazz. Pink ball in center. Three reserves.
+7787 43 62 8 2/68 0 8 W4|_ ? Gnar ? Viego|Teleports into three-item enemy tank. No cash. Three reserves.
+7837 44 52 8 - - 8 L1||Home view after losing ten. Six figures forward including winged ally and split rear trio. Three reserves.
+7877 45 52 8 4/68 0 8 L1|Yuumi Galio Gnar Syndra _|Reads emblem on Yorick. Bard by three-item carry on left. Two matching reserves on bench.
+7917 45 52 8 4/68 7 8 L1||Bench falls to two. Combat concentrated left. Bard and another shooter survive late.
+7957 46 41 8 6/68 0 8 L2|Renekton Galio _ Ekko Katarina|Lost 11. Two left and single right backliner. Bard and pink unit held.
+8007 47 29 8 8/68 6 8 L3|Yunara Leona Draven Graves Briar|Checks two-star Galio with Rock emblem. Front spans middle. Loaded carry and Bard right.
+8057 51 29 8 10/68 4 8 L3|Malzahar Bard ? ? Ekko|Winged ally wide left. Main carry and Bard still right. Two bench units plus loot.
+8097 51 29 8 10/68 1 - L3|Malzahar _ ? ? Ekko|Bard slot clears. One reserve remains. Battle in lower right.
+8147 52 14 8 12/68 6 8 L4|Yunara _ ? ? Shyvana|Fifteen lost. Empty bench. Bard now has two items. Fights level nine.
+8197 53 14 8 14/68 0 8 W1|? Xayah ? Yunara Renekton|Survives. Two reserves including Bard. Front spread, two loaded units rear right.
+8257 54 14 8 - - - W2||Completed items carousel from bottom. Actual pickup unclear.
+8307 55 14 8 16/68 0 8 W2||Drags Bard toward left, now three items. Carry stays back right. One reserve.
+8367 56 1 8 18/68 0 8 L1|? ? Graves Garen ?|Lost 13. Both item holders on left now. Two bench pieces.
+8407 56 1 8 18/68 0 8 L1||Both loaded units end up right for combat. Same shop.
+8427 56 - 8||Eliminated at negative 13. Switches to spectating.
+8717 56 -||Results show title sixth and RRQ YBY1 fifth in same lobby.

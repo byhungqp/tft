@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TFT • Round decision tree</title>
+<style>
+:root{--ink:#182e30;--dark:#103b3c;--text:#27464a;--muted:#506668;--paper:#f6f6ef;--line:#d1dcd5;--cream:#fffefa;--green:#006653;--lime:#d7f58e;--gold:#ffca79}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+main{width:min(1410px,94%);margin:auto;padding-bottom:32px}
+a{color:var(--green);text-underline-offset:3px}button,a,select,summary{cursor:pointer}button,select,input{font:inherit;color:inherit;background:var(--cream);border:1px solid #bdcec6;border-radius:7px;min-height:37px;padding:6px 10px}
+button:hover{background:#e4f3dd}select,input{width:100%;min-width:0;font-size:14px}
+input:focus,select:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c17c1d;outline-offset:2px}
+small,.small{font-size:13px;color:var(--muted)}.mini{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:750}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,42px);letter-spacing:-.042em;line-height:1.2}h2{font-size:21px;letter-spacing:-.025em}h3{font-size:17px}
+header,footer,.row,nav,.stage{display:flex;flex-wrap:wrap;gap:9px;align-items:center}header,footer,.between{justify-content:space-between}
+header{padding:24px 0 18px;gap:15px}nav{gap:16px;font-size:14px}header .mini{color:var(--green);margin-bottom:6px}
+.stage{border-block:1px solid var(--line);padding:13px 0;gap:8px}.stage .mini{color:var(--muted);margin-right:4px}
+.stage button{font-weight:650;min-width:39px}.stage button[aria-pressed=true]{border-color:var(--dark);color:white;background:var(--dark)}
+#rounds,#stages{display:flex;gap:5px;flex-wrap:wrap}.sep{height:27px;width:1px;background:var(--line);margin:0 6px}
+.examples{padding:13px 0;gap:8px}.examples button,.light{font-size:13px;min-height:31px;padding:4px 10px}.examples .mini{color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(300px,365px) minmax(0,1fr);gap:20px;align-items:start}
+.panel{border:1px solid var(--line);border-radius:13px;background:var(--cream);padding:18px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;margin:12px 0}
+label{display:block;min-width:0;font-size:13px;font-weight:600;color:var(--text)}label input,label select{display:block;margin-top:4px;font-weight:400}
+summary{font-weight:650}details.block{padding:12px 0 0;border-top:1px solid var(--line);margin-top:13px}
+details.block p{margin-top:9px}.stack{display:grid;gap:15px;min-width:0}
+#result{border-radius:14px;color:white;background:var(--dark);padding:22px 24px}
+#result .mini{color:var(--lime)}#result h2{font-size:clamp(21px,2.35vw,32px);line-height:1.23;max-width:37em;margin:13px 0}
+#result small,#result .small{color:#d3e5de}.pill{padding:4px 10px;font-weight:650;color:#133839;background:var(--lime);border-radius:20px;font-size:13px}
+.pill.warn{background:var(--gold)}.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px;border-top:1px solid #ffffff40;padding-top:12px}
+.nums strong{display:block;font-size:21px;line-height:1.3}.nums small{font-size:12px}
+#actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.action{position:relative;padding-left:23px;overflow:hidden}.action:before{content:'';position:absolute;left:0;width:5px;top:0;bottom:0;background:var(--bar)}
+.action h3{display:flex;align-items:center;gap:9px}.action h3 span{font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.action p{margin-top:8px;color:var(--text)}.action .base{border-top:1px solid var(--line);padding-top:9px;font-size:13px;color:var(--muted)}
+#branches p{border-left:2px solid #89b595;padding:10px 0 0 16px;margin-left:4px;font-size:14px}
+#branches p:before{content:'→';margin:0 6px 0 -14px;color:var(--green)}
+#focus{margin:12px 0;background:#ecf3dc;padding:13px 16px;border-radius:8px}#focus a{font-weight:650}
+.hist{display:flex;height:8px;gap:3px;margin:12px 0 5px;border-radius:8px;overflow:hidden}.hist i{background:var(--green)}
+#evidence details{border-top:1px solid var(--line)}#evidence summary{font-size:14px;padding:11px 0;display:grid;grid-template-columns:100px 1fr auto;align-items:center;gap:9px}#evidence summary:before{display:none}
+#evidence summary b{color:var(--green)}#evidence summary b:before{content:'＋ ';font-weight:500}#evidence details[open] summary b:before{content:'− '}
+#evidence summary span{font-weight:500;color:var(--text)}.reading{padding:10px 12px;border-left:2px solid var(--line);margin:8px 0;font-size:14px}.matched{background:#edf6f3;border-color:var(--green)}
+.reading p{margin-top:4px}.note{padding:10px 0 12px}.hint{font-size:13px;color:#705123;margin-top:9px}#recipe{font-size:14px}footer{padding:18px 0;color:var(--muted);font-size:13px}
+@media(max-width:1020px){.layout{grid-template-columns:305px minmax(0,1fr);gap:14px}.panel{padding:14px}#actions{grid-template-columns:1fr}.sep{display:none}.stage{gap:7px}.nums{grid-template-columns:1fr 1fr}#evidence summary{grid-template-columns:1fr auto}#evidence summary span{grid-column:1/-1;grid-row:2}}
+@media(max-width:760px){main{width:94%}.layout{display:flex;flex-direction:column;gap:14px}.layout>*{width:100%}.stack{display:contents}#result{order:-1;padding:17px}.stage{display:grid;grid-template-columns:52px 1fr}.stage button{min-width:31px;min-height:35px;padding:4px 6px;font-size:14px}label input,label select{font-size:16px}header{padding:16px 0}.examples{gap:6px}.examples .mini{width:100%}.nums{gap:8px}#actions{gap:10px}.mini{font-size:10px}#stages,#rounds{gap:4px}.panel{padding:15px}.examples button{padding:5px 7px}.row{gap:7px}}
+@media print{header nav,aside,.stage,.examples,footer,button,#evidence{display:none!important}.layout{display:block}#result,#result small,#result .mini{background:white;color:black}.action{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><div><div class="mini">TFT &nbsp; / &nbsp; 19.2b &nbsp; / &nbsp; Play for top three</div><h1>Round decision tree</h1></div>
+<nav><a href="tft-19.2b-round-card.html">Round card</a><a href="TFT-LIVE.md">Live plan</a><a href="tft-live.html">Item index</a><a href="tft-19.2b-rounds.html">Compare replays</a><a href="tft-19.2b-tree.md">Written tree</a></nav></header>
+<div class="stage"><span class="mini">Stage</span><div id="stages"></div><div class="sep"></div><span class="mini">Round</span><div id="rounds"></div></div>
+<div class="row examples"><span class="mini">Try a position</span><button data-demo="early">3-5 · Eight losses</button><button data-demo="race">4-1 · Contested four-cost</button><button data-demo="rebuild">4-2 · 39 HP</button><button data-demo="nine">5-2 · Push nine?</button><button data-demo="late">5-6 · Lethal</button></div>
+<div class="layout">
+<aside class="panel">
+<div class="row between"><h2>Our position</h2><button id="clear" class="light">Clear</button></div>
+<p class="small" id="source">Enter the latest board or try an example.</p>
+<div id="fields"></div>
+<div id="stateHint" class="hint"></div>
+<details class="block"><summary>Calculator assumptions</summary>
+<p class="small">Use a hard plausible hit against the next opponent. Reserve the total cost of units you need to buy. XP costs 4g per 4 XP. The cap hint uses the standard table. Override it for Janna or other modifiers. Blank free rolls count as zero. Positive streaks mean wins, negative mean losses.</p>
+<p class="small">Floors apply after purchases. Start at 50g for a stable reroll, 30g for a close contested reroll, 20g when stabilizing or racing four-costs, 10g with one similar loss to spare and 0g if the next hit eliminates you. Stop early on a hit. These are coaching defaults.</p>
+<p class="small">Use “Stronger replacement ready” only after pricing it and checking the transfer. A quest requires its actual final unit and all other conditions. No live game or internet data is read.</p></details>
+<details class="block" open><summary>Check a recipe</summary>
+<div class="fields"><label>Component A<select id="a"></select></label><label>Component B<select id="b"></select></label></div>
+<p id="recipe"></p>
+<p class="small">Verify the holder, star level, available slot and patch in <a href="https://tactics.tools/explorer-advanced/" target="_blank" rel="noopener">Explorer</a> or <a href="https://www.metatft.com/" target="_blank" rel="noopener">MetaTFT</a>. No live stats are attached. Keep a transfer method ready.</p>
+</details></aside>
+<div class="stack">
+<section id="result" aria-live="polite"></section>
+<section id="actions"></section>
+<section class="panel" id="branches" hidden></section>
+<section class="panel">
+<div class="row between"><h2>Replay evidence</h2><span class="small" id="coverage"></span></div>
+<div id="focus"></div>
+<div class="small">Highest level observed per player this round</div>
+<div class="hist" id="hist"></div><div id="levels" class="small"></div>
+<p class="small note" id="method"></p>
+<div id="evidence"></div>
+</section>
+</div></div>
+<footer><span>13 player views · 12 matches · 428 player-rounds · 880 selected checks</span><a href="tft-19.2b-vods.md">Sources and limitations</a></footer>
+</main>
+<script>
+const data=/*DATA*/
+const tree=(/*ENGINE*/)(data)
+const nearby=/*NEAR*/
+const $=id=>document.getElementById(id)
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const link=(p,label)=>'<a target="_blank" rel="noopener" href="'+esc(p.url)+'">'+esc(label)+' ↗</a>'
+const groups=[
+ ['Current round',{phase:'Phase',board:'Board strength',hp:'Health',hit:'Likely damage',level:'Level',gold:'Gold',xp:'Current XP',cap:'XP target',reserve:'Gold for units',free:'Free rolls',streak:'Streak (+W / −L)',route:'Plan'}],
+ ['Board and shop',{slot:'Next slot',target:'Upgrade',contest:'Pool',swap:'Pivot',reward:'Delayed reward',need:'Last fight',item:'Item opportunity'}]
+]
+const labels=Object.assign({},...groups.map(g=>g[1]))
+const select=(id,obj)=>'<select id="'+id+'">'+Object.entries(obj).map(([k,v])=>'<option value="'+k+'">'+esc(v)+'</option>').join('')+'</select>'
+$('fields').innerHTML=groups.map(([title,set],i)=>(i?'<div class="mini">'+title+'</div>':'')+'<div class="fields">'+Object.entries(set).map(([k,v])=>'<label>'+v+(tree.options[k]?select(k,tree.options[k]):'<input type="number" inputmode="'+(k==='streak'?'text':'numeric')+'" id="'+k+'" min="'+tree.bounds[k][0]+'" max="'+tree.bounds[k][1]+'" placeholder="'+(k==='free'?'0':'—')+'">')+'</label>').join('')+'</div>').join('')
+const demos={
+ early:['Greed G5 · 3-5. HP, streak and level from the recording. Spending inputs are illustrative.',{round:'3-5',level:7,xp:0,hp:42,gold:54,reserve:6,hit:11,streak:-8,board:'weak',slot:'none',route:'four',target:'pair',need:'front',item:'fix',contest:'open'}],
+ race:['Our Pentakill review. Simulated matchup and contest using the 72g budget.',{round:'4-1',hp:100,level:7,xp:29,gold:72,reserve:8,hit:13,streak:10,board:'strong',route:'four',slot:'add',target:'core',contest:'race',need:'damage'}],
+ rebuild:['title G1 · 4-2. Mid-transition at 75g. Assume a playable eighth unit and a 13-HP hit.',{round:'4-2',hp:39,level:7,xp:28,gold:75,hit:13,reserve:8,streak:-1,board:'weak',slot:'add',target:'core',route:'four',need:'front'}],
+ nine:['Greed G1 · 5-2. Example assumes a strong core, a ready ninth unit and 8g in purchases.',{round:'5-2',hp:56,hit:15,level:8,xp:20,gold:63,reserve:8,free:3,streak:3,board:'strong',slot:'add',target:'done',route:'nine',need:'none'}],
+ late:['Greed G2 · 5-6. Example assumes a 13-HP hit with a ready item and no spare gold.',{round:'5-6',hp:5,hit:13,level:9,xp:5,gold:0,reserve:0,streak:-2,board:'weak',slot:'none',target:'pair',need:'front',item:'fix'}]
+}
+const colors=['#187961','#a75e20','#426a9d','#855487']
+let active=data.rounds.find(r=>r.id===location.hash.slice(1))||data.rounds.find(r=>r.id==='4-1')
+function stageBar(){
+ const stage=active.id[0]
+ const btn=(id,label,current)=>'<button data-round="'+id+'" aria-pressed="'+current+'">'+label+'</button>'
+ $('stages').innerHTML=[1,2,3,4,5,6].map(s=>btn(s+'-1',s,+stage===s)).join('')
+ $('rounds').innerHTML=data.rounds.filter(r=>r.id[0]===stage).map(r=>btn(r.id,r.id,r.id===active.id)).join('')
+}
+const read=()=>Object.fromEntries([['round',active.id],...Object.keys(labels).map(k=>[k,$(k).value])])
+function recipe(){
+ const a=$('a').value,b=$('b').value
+ const it=data.items.find(x=>x.recipe.slice().sort().join('/')===[a,b].sort().join('/'))
+ $('recipe').textContent=it?it.name+' · '+it.effect:a&&b?'Check this combination in the client.':'Choose two actual components. This checks the recipe only.'
+}
+function showEvidence(x){
+ const r=active
+ $('coverage').textContent=r.views.length+' player '+(r.views.length===1?'view':'views')+' · '+r.matches+(r.matches===1?' match':' matches')
+ $('levels').textContent=r.distribution
+ const tally={}
+ for(const v of r.views)tally[v.max]=(tally[v.max]||0)+1
+ $('hist').innerHTML=Object.entries(tally).map(([n,c],i)=>'<i title="Level '+n+' · '+c+'" style="flex:'+c+';background:'+colors[i%4]+'"></i>').join('')
+ $('focus').innerHTML=esc(r.focus).replace(/\b[GTY]\d\b/g,k=>{const v=r.views.find(v=>v.tag===k);return link(v.round.points[0],v.name)})
+ const args={}
+ for(const k of ['hp','level','gold'])if(x[k]!=='')args[k]=+x[k]
+ const small=r.views.length<4?'Small sample. ':''
+ $('method').textContent=small+'Open a player for timestamps. A close reading matches HP, level and gold at one moment. One level, 10 HP and 10 gold carry equal weight. No observed match means a field was missing. Readings can be mid-fight. '+(r.matches<r.views.length?'title G3 and YBY1 G3 share a lobby. ':'')+'Results do not drive the calls.'
+ $('evidence').innerHTML=r.views.map(v=>({v,best:nearby(v.round,args)})).sort((a,b)=>(a.best?.distance??1e6)-(b.best?.distance??1e6)).map(({v,best})=>{
+  const q=v.round,measure=best?.p||q.points[0]
+  const pos=p=>[p.hp!=null?p.hp+' HP':'',p.level?'Lv '+p.level:'',p.xp?'XP '+p.xp:'',p.gold!=null?p.gold+'g':'',p.streak,p.fielded!=null?p.fielded+'/'+p.capacity+' fielded':'',p.free!=null?p.free+' free':''].filter(Boolean).join(' · ')
+  return '<details><summary><b>'+v.name+'</b><span>'+esc(pos(measure))+'</span><small>'+v.place+' overall</small></summary><p>'+esc(v.line)+' · '+esc(q.outcome)+'</p><p class="small">'+esc(q.title)+'</p>'+q.points.map(p=>'<div class="reading'+(p===best?.p?' matched':'')+'">'+link(p,p.time)+' · '+esc(pos(p))+'<p>'+esc(p.evidence)+'</p>'+(p.shop?'<small>'+esc(p.shop.join(' / '))+'</small>':'')+'</div>').join('')+'</details>'
+ }).join('')
+}
+function render(){
+ $('branches').hidden=true
+ const x=read()
+ const cap=tree.standard(+x.level)
+ $('cap').placeholder=cap?cap+' default':'—'
+ const r=active
+ let d
+ try{d=tree.decide(x)}catch(error){
+  $('result').innerHTML='<span class="mini">'+r.id+' · Check inputs</span><h2>'+esc(error.message)+'</h2>'
+  $('actions').innerHTML=''
+  $('stateHint').textContent=error.message
+  showEvidence({hp:'',level:'',gold:''})
+  return
+ }
+ const money=v=>v===null?'—':v+'g'
+ const tile=(label,val)=>'<div><strong>'+val+'</strong><small>'+label+'</small></div>'
+ const cards=[['level','Level'],['roll','Roll'],['item','Slam or hold'],['pivot','Pivot']]
+ const missing=['hp','hit','level','xp','gold','reserve'].filter(k=>!x[k]).map(k=>labels[k])
+ if(x.board==='unknown')missing.push('Board strength')
+ $('stateHint').textContent=(r.kind==='PvP'&&x.phase==='plan'&&missing.length?'For a priced call, check '+missing.join(', ')+'. ':'')+'Use the client XP target and actual deployment cap. Recheck after a purchase.'
+ const sub=d.paid!==null?'After '+(d.spend?'leveling':'holding level')+' and reserving '+x.reserve+'g, the budget allows up to '+d.free+' free and '+d.paid+' paid refreshes at this floor. Only roll if the upgrade is live.':d.spend?'Recheck the board after leveling. '+d.roll:'The action changes with your position. Round notes below are coaching guidance.'
+ $('result').innerHTML='<div class="row between"><span class="mini">'+r.id+' &nbsp; / &nbsp; '+r.kind+' &nbsp; / &nbsp; '+esc(r.title)+'</span><span class="pill'+(d.lives!==null&&d.lives<=1?' warn':'')+'">'+esc(d.reason)+'</span></div><h2>'+esc(d.call)+'</h2><div class="small">'+esc(sub)+'</div><div class="nums">'+tile('Similar losses survived',d.lives??'—')+tile('Next level cost',money(d.cost))+tile('If buying XP',d.after!==null&&d.after<0?(-d.after)+'g short':money(d.after))+tile('Roll floor',money(d.floor))+'</div>'
+ $('actions').innerHTML=cards.map(([k,label],i)=>'<article class="action panel" style="--bar:'+colors[i]+'"><h3><span>0'+(i+1)+'</span>'+label+'</h3><p>'+esc(d[k])+'</p>'+(d[k]!==d.guide[k]&&!d[k].includes(d.guide[k])?'<p class="base"><b>'+r.id+' guide</b> · '+esc(d.guide[k])+'</p>':'')+'</article>').join('')
+ const forks=tree.branches(x,d)
+ if(forks.length){
+   $('branches').hidden=false
+   $('branches').innerHTML='<h3>What changes the call?</h3>'+forks.map(b=>'<p><b>'+esc(b.label)+'</b> · '+esc(b.call)+'</p>').join('')
+ }
+ showEvidence(x)
+}
+function change(id,x={},note='New round. Enter the latest position.'){
+ active=data.rounds.find(r=>r.id===id)
+ for(const k of Object.keys(labels))$(k).value=x[k]!=null?String(x[k]):tree.options[k]?Object.keys(tree.options[k])[0]:''
+ $('source').textContent=note
+ $('a').value=$('b').value=''
+ recipe()
+ stageBar()
+ render()
+}
+for(const id of ['a','b']){
+ $(id).innerHTML='<option value="">Choose</option>'+data.components.map(c=>'<option>'+esc(c)+'</option>').join('')
+ $(id).onchange=recipe
+}
+for(const k of Object.keys(labels))$(k).oninput=()=>{
+ if(k==='level'){$('cap').value='';$('xp').value=''}
+ $('source').textContent='Current inputs · recheck before lock.'
+ render()
+}
+document.addEventListener('click',event=>{
+ const b=event.target.closest('button')
+ if(!b)return
+ const {round,demo}=b.dataset
+ if(round&&round!==active.id)change(round)
+ if(demo){const [note,x]=demos[demo];change(x.round,x,'Training example · '+note)}
+})
+$('clear').onclick=()=>change(active.id)
+change(active.id,{},'Choose a new round to reset inputs, or try a training example.')
+</script>
+</body></html>

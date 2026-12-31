@@ -1,0 +1,92 @@
+Seconds Round HP Level XP Gold Fielded Streak FreeRolls | Shop | Replay evidence
+769 11 100 1||ZETA title opens team planner and reads Collab tooltip. Different lobby from YBY1.
+789 12 100 1||Opening PvE with a single unit toward left. Tear in tray, one unit on bench.
+809 13 100 2 0/2 4 1|_ _ _ Kennen Yunara|Three shop slots empty. Four units on bench. Only 1/2 deployed.
+829 13 100 2 0/2 2 2|_ _ _ _ _|Remaining shop slots cleared. Two fighting from back left, five on bench.
+849 14 100 3 0/6 7 2|Illaoi Lillia Zoe Yunara Taric|Tear and Cloak visible. Holds five benched pieces including Kennen.
+869 14 100 3 0/6 7 2|Illaoi Lillia Zoe Yunara Taric|Tournament client pauses. Same shop and 7 gold through 15:09.
+929 14 100 3 0/6 7 2||Play resumes. No round advance during pause.
+939 14 100 3 0/6 4 3|Illaoi _ _ _ Taric|Three purchases consistent with Lillia, Zoe and Yunara leaving the shop. Two Bodyguard active.
+959 14 100 3 0/6 10 -|_ _ _ _ _|After PvE, bank at ten. Tear, Cloak and Rod visible. Four bench units.
+969 21 100 3||Augment menu shows an economy option on left, Armor Stand middle and Portable Forge on right.
+979 21 100 3 - - 3||Artifact selection follows. Rightmost is Lich Bane. This supports taking Portable Forge.
+989 21 100 3||Scouts another board.
+999 21 100 3 2/6 12 3|_ Kayn Kayn Kennen Yunara|Hovers Tear. Artifact on the rear-left unit, two tanks in front. Five on bench.
+1009 21 100 3||Scouts iCeEmperoz’s Hyperpop board with two seconds left.
+1039 21 96 3 2/6 11 3 L1|_ _ _ _ _|Lost to Kawaii TsuKiko. Several units benched, two Kayns visible.
+1059 22 96 3 4/6 20 3 L1|Lux Kayn _ _ _|Hovers Lich Bane in tray. Bench now nearly empty, leaving 20 gold.
+1089 22 96 3 4/6 20 3 L1|Lux Kayn _ _ _|Fights level four opponent. Tear and Lich Bane on a single unit in rear right. Two benched.
+1129 22 91 3 4/6 20 - L2|Lux Kayn _ _ _|Loss. Checks Collab tracker at 0/7. No change to the two remaining shop units.
+1179 23 91 4 0/10 27 4 L2|Elise Jax Varus Kayn _|Two Bodyguards. Both backliners near right against pigpig. Two units on bench.
+1199 24 85 4 - - - L3||Carousel with 85 HP. Selection obscured.
+1219 24 85 4||Uses remaining carousel time to scout a board with two Protector.
+1239 25 85 4 2/10 28 4 L3|Sett Draven Taric Qiyana _|Three Collab active. Hovers Rod over Evelynn, already holding Lich Bane and another item. Seven bench units.
+1269 25 85 4 2/10 31 4 L3|Sett Draven Taric _ _|Fights CleannuerHSH on a pink arena. Qiyana slot now empty. Four on bench, bank above 30.
+1299 25 78 4 2/10 30 - L4|_ Draven ? _ _|Loss. Two Jax copies held at far right.
+1329 26 78 4 4/10 36 4 L4||Formation left with itemized carry. Five bench units.
+1349 26 78 4 4/10 40 4 L4|Nasus Lucian _ Gnar Elise|Against LiBear. Holds 40 during combat. Three bench units including two Jax.
+1379 27 71 4 6/10 48 4 L5||Right-side formation into Krugs. One-gold drag prompt. Holds Jax pair. Five consecutive losses.
+1419 31 71 4 8/10 62 4 L5|Katarina Gnar Jax Jax Karthus|Three Collab and two Bodyguards. Jax pair on bench and two Jax in shop. Can buy an upgrade and XP without breaking 50.
+1459 31 71 5 2/20 55 5 L5||Three Bodyguard now active. Itemized Jax fighting. Tracker 4/30. Five bench units.
+1499 32 71 5 4/20 66 5 W1|Neeko Zoe Kennen Jax Gnar|Win ended five losses. Two augment icons visible. Itemized Jax left. 16 XP required.
+1509 32 71 6 0/36 50 6 W1|Neeko Zoe Kennen Jax Gnar|Four Bodyguard and three Collab. Levels with same shop and holds exactly 50.
+1515 32 71 6||Scouts another board.
+1529 32 71 6 0/36 50 6 W1|Neeko Zoe Kennen Jax Gnar|Jax moved to right of central four-unit line. Ranged unit still rear left.
+1539 32 71 6 0/36 50 6 W1|Neeko Zoe Kennen Jax Gnar|Last four seconds. Ranged unit now also right, shop unchanged.
+1569 32 71 6 0/36 50 6 W1||Fights The Smile. Three bench units. No net gold change in this interval.
+1599 33 63 6 2/36 55 6 L1||Loss of eight. Jax left. Holding two more Jax copies at right of bench. Three-gold drag prompt.
+1629 33 63 6 6/36 51 6 L1|Varus Neeko _ _ _|Four XP added with bank four lower. Three slots cleared. Left-heavy setup.
+1659 33 63 6 6/36 52 6 W1|Varus Neeko _ _ _|Wins and keeps extra Jax pair. Bench drag visible.
+1679 34 63 6||Carousel. Holds near lower edge with Tear nearby. Actual selection not confirmed.
+1689 34 63 6 - - 6||Back to home board. Five bench units including both Jaxes, units left.
+1719 35 63 7 0/60 40 7 W1|_ Qiyana Ziggs Kai’Sa Swain|Level 7. Hovers Ionic Spark on Jax. Four Bodyguard and three Collab. Board left.
+1779 36 51 7 2/60 46 7 L1|Camille _ Ziggs Neeko Lillia|Drops 12 HP. Two similar frontline models. Five up front, two back right. Three bench units.
+1809 36 51 7 2/60 46 7 L1|Camille _ Ziggs Neeko Lillia|Six aligned across row one, with one isolated rear right. Same shop as before.
+1839 36 51 7 2/60 50 - W1||Round resolves at 50 gold. Bench thinned from three to two.
+1869 37 51 7||Scouts five Rock on a pink arena at Wolves.
+1879 37 51 7 4/60 63 7 W1|Yorick Renata _ Camille Malzahar|Loot on board and four bench slots occupied. Rear unit still right.
+1919 41 51 7 6/60 73 7 W1|Amumu _ _ Ekko _|Holds level 7, six forward and one back. Bench clear. 54 XP missing at this point.
+1929 41 51 7||Fights Kawaii, tracker shows 48/60, bench fills.
+1939 41 51 7 26/60 53 7 W1|Amumu _ _ Ekko _|20 additional XP, bank down 20 net. Tracker 56/60. Six benched pieces. XP change alone cannot identify transactions.
+1969 42 39 7 28/60 75 3 L1|Sett Senna Camille Zoe Syndra|Third augment icon now present. Strips board to three, items and coins visible. Six bench units. Needs 32 XP to 8.
+1989 42 39 8 0/68 13 8 L1|Leona Renekton Bard Ezreal Aurora|Full board. Ahri and Yuumi toward the back. Six bench units including a second Ahri. Items still on left. Net 62 gold drop includes leveling.
+1999 42 39 8 0/68 2 8 L1|Xayah Ekko Senna Bard Gnar|Frontline upgrade animation. Two units remain benched. Eleven more net gold spent.
+2019 42 39 8 0/68 1 8 L1|Ezreal Karthus _ Lux Elise|Fights LiBear. Itemized Yuumi on left with Ahri beside her. Keeps Ahri on bench.
+2029 42 39 8 0/68 1 8 L1||Same pair in reserve. Multiple allied units alive.
+2039 42 39 8||Scouts a different fight after own combat.
+2049 43 39 8 2/68 3 8 W1|Kai’Sa Lux Lux Syndra Senna|Win. Five across front, three in rear left. Extra Ahri on bench.
+2069 43 39 8 2/68 3 8 W1|Kai’Sa Lux Lux Syndra Senna|Moves Ahri and Yuumi to rear right. One ranged unit isolated left. No gold change.
+2099 43 39 8 2/68 3 8 W1||Fighting from the right with three units on bench.
+2119 43 39 8 2/68 4 - W2||Wins again. Same shop.
+2139 44 39 8||Carousel. Title near center. Item choice unverified.
+2189 45 39 8 4/68 4 8 W2|Malzahar Karthus _ Varus _|Ahri and Yuumi paired on right. One unit positioned on left back corner. One bench piece.
+2209 45 39 8 4/68 4 8 W2||Fights iCeEmperoz. Same bank during combat.
+2219 45 39 8||Scouts five True Damage fight on another board.
+2229 46 39 8 6/68 6 8 W3|Yone Syndra Bard Mel Lux|Returns from third win. Three benched.
+2249 46 39 8 6/68 11 8 W3||Moves an 11-gold frontliner closer to center. One bench piece left. Itemized carries right at this point.
+2279 46 39 8 6/68 11 8 W3|Ahri ? Bard Mel Lux|Four K/DA active. Fights on home arena. Itemized carriers together left. A single bench unit.
+2309 47 39 8 8/68 19 8 W4||Four consecutive wins since rolldown. Drag prompt at rear left shows 11g. Five units on front line.
+2339 47 39 8 8/68 30 8 W4|Yone Nasus Katarina Ekko Bard|PvE damage panel led by 8725. Bank rebuilt to 30. One bench unit.
+2359 51 39 8 10/68 39 8 W4|Varus Briar Ahri Mel Briar|Five forward. Two carriers right with a third unit alone left. One bench unit.
+2389 51 39 8 10/68 35 8 W4|Varus Briar Ahri _ Briar|Mel slot empty, two bench units. Both carriers now fighting on left.
+2419 51 39 8 10/68 36 8 W5||Fifth win. Two on bench.
+2449 52 39 8 12/68 46 8 W5|Amumu Lux Briar Graves Sona|Five forward with carry pair left, lone unit back right. One reserve. Still 56 XP short of nine.
+2479 52 39 8 12/68 47 8 W6||Six wins. Shop unchanged. Three players have been eliminated.
+2509 53 39 9 2/68 3 9 W6|Jhin Lucian Renata_Glasc Ekko Amumu|Level nine. Five front and four rear, carries on left, new unit on right. One benched. The apparent bank drop across rounds includes income.
+2539 53 39 9||Combat end animation on home board. Next streak reading confirms win.
+2559 54 39 9 - - 9 W7||During carousel, views own board with formation flipped. Carriers right and two ranged units left.
+2579 54 39 9||Checks opponent with four units across front center. Carousel pick unclear.
+2609 55 39 9 4/68 13 9 W7|Miss_Fortune Swain Yuumi Swain _|Seven wins. Four K/DA, three Jazz. Two itemized units on right and a unit ahead of them. Single reserve.
+2639 55 39 9 4/68 13 9 W7||Fights iCeEmperoz. Carriers stay on right. Same shop.
+2669 56 23 9 6/68 6 9 L1|? Malzahar Jax Zeri Taliyah|Down 16 HP. Four reserves including Yuumi. Frontline spread, Ahri and Yuumi still together on right.
+2699 56 23 9 6/68 0 9 L1|Kayn Draven ? Mel Graves|Fights pigpig. Different shop, bank empty, three on bench.
+2729 56 23 9 6/68 1 - W1||Wins. Four-gold drag prompt over third bench piece. Only one other player left with positive HP.
+2759 57 23 9 8/68 6 9 W1|Malzahar Briar Zed Ahri Yuumi|PvE with carry pair on right. Three units on bench.
+2779 61 23 9 - - 9 W1||Item armory shows Bramble Vest, Deathcap, Sunfire Cape, Giant Slayer and a blue item. Two extra Yuumis visible on bench. Pick unverified.
+2799 61 23 9 10/68 0 9 W1|Xayah Yone Bard Leona Mel|Reads item tooltip on K’Sante. Four K/DA and three Jazz. Two Yuumi reserves remain.
+2819 61 23 9 10/68 0 9 W1||Center clash with iCeEmperoz. Ahri on far right, Yuumi one hex inward.
+2849 62 7 9 12/68 5 8 L1|Yone Syndra Ahri Mel Gnar|Another 16 HP loss. Eight deployed, two Ahris and one Yuumi benched. Ahri in shop. Three K/DA.
+2859 62 7 9 12/68 4 6 L1||Down to six, gold coins on board. Ahri copy and another unit on bench.
+2869 62 7 9 12/68 7 - L1|Graves Varus ? Sona Bard|Board departs. Two active traits, many items in tray and bench empty after sell-down.
+2879 62 7 9 12/68 1 - L1|? Ahri Nidalee Ekko Nidalee|Fighting last opponent. New shop includes Ahri, one gold left.
+2909 62 - 9||Result shows ZETA title second behind iCeEmperoz. Three champions on title’s result line. The final chase did not win.
